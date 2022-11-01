@@ -1,1 +1,1 @@
-[Project Work Plan 407]: <https://docs.google.com/spreadsheets/d/1wthaHC0QiEg9jvRAHcedvlV6tO9HXOb648Zt6v6L_Mw/edit?usp=sharing>
+[This is the project work plan for CENG-407.](https://docs.google.com/spreadsheets/d/1wthaHC0QiEg9jvRAHcedvlV6tO9HXOb648Zt6v6L_Mw/edit?usp=sharing)
