@@ -17,7 +17,6 @@
 #### 6. References
 ***
 
-***
 
 # Introduction
 
@@ -27,6 +26,5 @@ Natural language processing (NLP) refers to the branch of computer science—and
 The aim of this study is to combining these branches and developing a Turkish Chatbot for Çankaya University to help people.By using NLP this computer program will simulate and processes human written conversation.If this task is beyond its capabilities or too complicated,chatbot will train itself with machine learning. 
 The benefit of this Chatbot will be that it understands and responds inTurkish language.
 
-***
 
 
