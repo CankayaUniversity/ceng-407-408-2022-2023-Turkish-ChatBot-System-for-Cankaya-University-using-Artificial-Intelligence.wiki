@@ -13,9 +13,16 @@ Group members:
 
 * 201826020 Ömer Burak Ergöl ([@NightSwindlerz])
 
+Contents:
+* [Home]
+* [Project Work Plan]
+* Literature Review
+
 [@aydandemirbuken]: <https://github.com/aydandemirbuken>
 [@mozgeuzun]: <https://github.com/mozgeuzun>
 [@NightSwindlerz]: <https://github.com/NightSwindlerz>
 [@duyguiremhalac]: <https://github.com/duyguiremhalac>
 [@KadirYldrm]: <https://github.com/KadirYldrm>
 
+[Home]: <https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki>
+[Project Work Plan]: <https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Work-Plan>
