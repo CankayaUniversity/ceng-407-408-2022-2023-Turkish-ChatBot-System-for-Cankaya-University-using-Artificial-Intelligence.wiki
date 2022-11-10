@@ -3,8 +3,7 @@
    ## Abstract
 1. ### Introduction
 2. ### Chatbots  
-* 2.1 What is Chatbot?
-* 2.1 aa
+   2.1 What is Chatbot?
 * 2.2 History Of Chatbots 
 * 2.3 Chatbot Methods
 * 2.4 Turkish Chatbots
