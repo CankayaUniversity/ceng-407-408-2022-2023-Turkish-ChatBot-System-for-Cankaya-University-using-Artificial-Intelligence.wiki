@@ -18,7 +18,7 @@
 ***
 
 
-# Introduction
+# 1. Introduction
 
 In our century artificial intelligence (AI) has become an important part in our lives with the increasing number of population and rapidly developing technology. As the interest in these fields increases due to the developing technology,henceover, artificial intelligence continues to branch out and make people's lives easier day by day.
 Machine learning is a branch of artificial intelligence (AI) and computer science which focuses on the use of data and algorithms to imitate the way that humans learn, gradually improving its accuracy. [1]
