@@ -1,7 +1,7 @@
 ***
 # Contents
 ## Abstract
-1. [Introduction](#introduction)
+1. [Introduction](#1-introduction)
 #### 2. Related Fields
 * ##### 2.1 An overview of Artiﬁcial Intelligence
 * ##### 2.2 Why Machine Learning?
@@ -28,5 +28,4 @@ The benefit of this Chatbot will be that it understands and responds inTurkish l
 
 [1]:<https://www.ibm.com/cloud/learn/machine-learning>
 [2]:<https://www.ibm.com/cloud/learn/natural-language-processing>
-
 
