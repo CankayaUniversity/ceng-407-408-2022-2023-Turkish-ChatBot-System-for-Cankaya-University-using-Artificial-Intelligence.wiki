@@ -1,22 +1,64 @@
 ***
+
 # Contents
+
 ## Abstract
-1. [Introduction](#1-introduction)
-#### 2. Related Fields
-* ##### 2.1 An overview of Artiﬁcial Intelligence
-* ##### 2.2 Why Machine Learning?
-#### 3. NLP
-* ##### 3.1 What is NLP?
-* ##### 3.2 NLP Methods
-#### 4. Chatbots  
-* ##### 4.1 What is Chatbot?
-* ##### 4.2 History Of Chatbots 
-* ##### 4.3 Chatbot Methods
-* ##### 4.4 Turkish Chatbots
-#### 5. Conclusion
-#### 6. References
+
+1. Introduction
+
+2. Natural Language Processing (NLP)
+
+  * 2.1 What is NLP?
+
+    > 2.1.1 Natural-Language Understanding (NLU)
+
+    > 2.1.2 Natural Language Generation (NLG)
+
+  * 2.2 NLP Techniques
+
+    > 2.2.1 Sentiment Analysis
+
+    > 2.2.2 Tokenization
+
+    > 2.2.3 Stop Word Removal
+
+    > 2.2.4 Keyword Extraction
+
+    > 2.2.5 Stemming
+
+    > 2.2.6 Lemmatization
+
+    > 2.2.7 POS Tagging
+
+    > 2.2.8 Named Entity Recognition
+
+3. Chatbots
+  * 3.1 What is Chatbot?
+  * 3.2 History of Chatbot
+  * 3.3 Chatbot Methods
+
+    > 3.3.1 Menu/Button Based Chatbots
+
+    > 3.3.2 Rule-Based Chatbots (Linguistic Based)
+
+    > 3.3.3 Keyword Recognition-Based Chatbots
+
+    > 3.3.4 Machine Learning Chatbots
+
+    > 3.3.5 Hybrid Model Chatbots
+
+    > 3.3.6 Voice Chatbots
+
+  * 3.4 Turkish Chatbots
+
+    > 3.4.1 Related Works
+
+      > 3.4.1.1 Turkish Venue Recommendation Chatbot
+
+      > 3.4.1.2 Turkish Chatbot Developed for Urban Transportation
+
+4. Conclusion
+
+References
+
 ***
-
-
-# 1. Introduction
-
