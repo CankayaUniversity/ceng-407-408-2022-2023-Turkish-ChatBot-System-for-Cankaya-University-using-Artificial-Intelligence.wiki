@@ -118,205 +118,230 @@ human written conversation. The benefit of this Chatbot will be that it understa
 Turkish language.
 
 # 2. Natural Language Processing (NLP)
-
   * ## 2.1 What is NLP?
+    Natural Language Processing (NLP) is a sub-branch of artificial intelligence (AI) and linguistics 
+    created to ensure that the input given by the human, is understood in order to provide communication 
+    between the human and the machine. 
+    Some of Usage Areas of NLP are given below:
 
-  Natural Language Processing (NLP) is a sub-branch of artificial intelligence (AI) and linguistics 
-created to ensure that the input given by the human, is understood in order to provide communication 
-between the human and the machine. 
-Some of Usage Areas of NLP are given below:
+    • Sentiment Analysis
 
-* Sentiment Analysis
+    • Text Classification
 
-* Text Classification
+    • Question Answering
 
-* Question Answering
+    • Chatbots & Virtual Assistants
 
-* Chatbots & Virtual Assistants
+    • Text Extraction
 
-* Text Extraction
+    • Machine Translation
 
-* Machine Translation
+    • Text Summarization
 
-* Text Summarization
+    • Market Intelligence
 
-* Market Intelligence
+    • Auto Correct & Spell Checking
 
-* Auto Correct & Spell Checking
+    • Web Searching
 
-* Web Searching
+    • Intent Classification
 
-* Intent Classification
+    • Urgency Detection
 
-* Urgency Detection
+    • Speech Recognition
 
-* Speech Recognition
+    • Argument Aggregation
 
-* Argument Aggregation
+    • Making Time Plot Using Temporal Logic
 
-* Making Time Plot Using Temporal Logic
+    Using high-power models in NLP, much more human-like outputs (writing poetry, writing 
+    texts, writing stories, etc.) and even works of art can produced.
+    NLP consists of two main topics which are Natural Language Understanding (NLU) and 
+    Natural Language Generation (NLG).[6] [7]
 
-  Using high-power models in NLP, much more human-like outputs (writing poetry, writing 
-  texts, writing stories, etc.) and even works of art can produced.
-  NLP consists of two main topics which are Natural Language Understanding (NLU) and 
-  Natural Language Generation (NLG).[6] [7]
+      > ### 2.1.1 Natural-Language Understanding (NLU)
 
-    > ### 2.1.1 Natural-Language Understanding (NLU)
+      NLU is a sub-branch of artificial intelligence that deals with the reading and understanding of natural 
+      language by the machine. The machine is intended to understand the user by using human language 
+      (natural language such as English, Turkish, French etc.) without the user knowing a programming 
+      language.
 
-    NLU is a sub-branch of artificial intelligence that deals with the reading and understanding of natural 
-language by the machine. The machine is intended to understand the user by using human language 
-(natural language such as English, Turkish, French etc.) without the user knowing a programming 
-language.
+      > ### 2.1.2 Natural Language Generation (NLG)
 
-    > ### 2.1.2 Natural Language Generation (NLG)
-
-    NLG is a sub-branch of artificial intelligence and natural language processing that translates computer 
-language into natural language by following grammar and spelling rules. While NLG is used to 
-generate language formats, NLU splits given sentences into data. So, NLG and NLU work in exact 
-opposite ways.[8]
+      NLG is a sub-branch of artificial intelligence and natural language processing that translates computer 
+      language into natural language by following grammar and spelling rules. While NLG is used to 
+      generate language formats, NLU splits given sentences into data. So, NLG and NLU work in exact 
+      opposite ways.[8]
 
   * ## 2.2 NLP Techniques
 
-  The history of NLP dates back to the Second World War. One of the first NLP models was the Turing 
-Machine created by Alan Turing. 
+    The history of NLP dates back to the Second World War. One of the first NLP models was the Turing 
+    Machine created by Alan Turing. 
 
-Inputs are transformed into data by going through all or more of the following pre-processing 
-steps.[9][10]
+    Inputs are transformed into data by going through all or more of the following pre-processing 
+    steps.[9][10]
 
-* Sentiment Analysis 
-* Tokenization
-* Stop word removal
-* Keyword Extraction
-* Stemming 
-* Lemmatization
-* Part-of-speech (POS) tagging
-* Named Entity Recognition
+    • Sentiment Analysis 
 
-    > ### 2.2.1 Sentiment Analysis
+    • Tokenization
 
-    Sentiment Analysis determines whether the sentence is positive, negative or neutral in meaning.
-“This chatbot app is ineffectual.” - Negative Sentence
-“This chatbot app works, I guess.” - Neutral Sentence
-“This chatbot app is great, it works perfectly.” - Positive Sentence
+    • Stop word removal
 
-    > ### 2.2.2 Tokenization
+    • Keyword Extraction
 
-    Tokenization implies the process of divide sentences into words (tokens). 
-Text: “When can I start my internship?”
-Tokens: {when, can, I, start, my, internship}
+    • Stemming 
 
-    > ### 2.2.3 Stop Word Removal
+    • Lemmatization
 
-    It is the method we use for words that are not predicted to have much meaning in the texts. These 
-words mean almost nothing on their own. The text is cleaned by removing the words that are 
-ineffective in our texts.[11]
-Some stop words for Turkish language are “bazı”, “bu”, “de”.
-Some stop words for English language are “the”, “a”, “an”.
+    • Part-of-speech (POS) tagging
 
-    > ### 2.2.4 Keyword Extraction
+    • Named Entity Recognition
 
-    Keyword extraction is a method to extract the significant word (keyword) using AI and machine 
-learning. 
-Text: “When can I start my internship?”
-Keywords: “start”, “internship”
+      > ### 2.2.1 Sentiment Analysis
 
-    > ### 2.2.5 Stemming
+      Sentiment Analysis determines whether the sentence is positive, negative or neutral in meaning.
 
-    Stemming is used to remove postfixes and prefixes to reach the root of the word which is the main 
-meaning part of a word.[12]
-List of Words: “Affection, Affects, Affecting, Affected, Affecting” 
-Root Word: “Affect”
-List of Words: “Çiçekçi, Çiçeğe, Çiçeği, Çiçekte, Çiçekten”
-Root Word: “Çiçek”
+      “This chatbot app is ineffectual.” - Negative Sentence
 
-    > ### 2.2.6 Lemmatization
+      “This chatbot app works, I guess.” - Neutral Sentence
 
-    Lemmatization is used to group different forms of a word that means the same thing. So, 
-lemmatization can group words. Lemmatization offers more context than stemming to machine.[13] 
-List of Words: “am, is, are, be”
-Lemma: “be”
+      “This chatbot app is great, it works perfectly.” - Positive Sentence
 
-    > ### 2.2.7 POS Tagging
+      > ### 2.2.2 Tokenization
 
-    POS Tagging is used to define the type of each word separately.
-Sentence: “When can I start my internship?”
-Part of Speech: “Question adverb, auxiliary verb, personal pronoun, verb, possessive 
-adjective, noun”
+      Tokenization implies the process of divide sentences into words (tokens). 
 
-    > ### 2.2.8 Named Entity Recognition
+      Text: “When can I start my internship?”
 
-    Named entity is a method that marks words such as place, person, organization etc. with a special 
-name.
-Sentence: “Where is Çankaya University?” 
-Tags: [{University: Çankaya University}]
-Some NLP systems may use predetermined rules to decide. Such systems are called rule-based NLP 
-systems. These systems must have very large and widely defined datasets and rules to perform 
-complex tasks. 
-Some NLP systems, on the other hand, work together with the machine learning discipline of artificial 
-intelligence and work based on a number of models and the method of training those models. These 
-systems are called model-based systems. BERT [14], RoBERTa [15], GPT-2[16] and GPT-3[17], which 
-are powerful and frequently used, can be given as examples of these models.
+      Tokens: {when, can, I, start, my, internship}
+
+      > ### 2.2.3 Stop Word Removal
+
+      It is the method we use for words that are not predicted to have much meaning in the texts. These 
+      words mean almost nothing on their own. The text is cleaned by removing the words that are 
+      ineffective in our texts.[11]
+
+      Some stop words for Turkish language are “bazı”, “bu”, “de”.
+
+      Some stop words for English language are “the”, “a”, “an”.
+
+      > ### 2.2.4 Keyword Extraction
+
+      Keyword extraction is a method to extract the significant word (keyword) using AI and machine 
+      learning. 
+
+      Text: “When can I start my internship?”
+
+      Keywords: “start”, “internship”
+
+      > ### 2.2.5 Stemming
+
+      Stemming is used to remove postfixes and prefixes to reach the root of the word which is the main 
+      meaning part of a word.[12]
+
+      List of Words: “Affection, Affects, Affecting, Affected, Affecting” 
+
+      Root Word: “Affect”
+
+      List of Words: “Çiçekçi, Çiçeğe, Çiçeği, Çiçekte, Çiçekten”
+
+      Root Word: “Çiçek”
+
+      > ### 2.2.6 Lemmatization
+
+      Lemmatization is used to group different forms of a word that means the same thing. So, 
+      lemmatization can group words. Lemmatization offers more context than stemming to machine.[13]
+
+      List of Words: “am, is, are, be”
+
+      Lemma: “be”
+
+      > ### 2.2.7 POS Tagging
+
+      POS Tagging is used to define the type of each word separately.
+
+      Sentence: “When can I start my internship?”
+
+      Part of Speech: “Question adverb, auxiliary verb, personal pronoun, verb, possessive 
+      adjective, noun”
+
+      > ### 2.2.8 Named Entity Recognition
+
+      Named entity is a method that marks words such as place, person, organization etc. with a special 
+      name.
+
+      Sentence: “Where is Çankaya University?” 
+
+      Tags: [{University: Çankaya University}]
+
+   Some NLP systems may use predetermined rules to decide. Such systems are called rule-based NLP 
+   systems. These systems must have very large and widely defined datasets and rules to perform 
+   complex tasks. 
+   Some NLP systems, on the other hand, work together with the machine learning discipline of artificial 
+   intelligence and work based on a number of models and the method of training those models. These 
+   systems are called model-based systems. BERT [14], RoBERTa [15], GPT-2[16] and GPT-3[17], which 
+   are powerful and frequently used, can be given as examples of these models.
 
 # 3. Chatbots
 
   * ## 3.1 What is Chatbot?
 
-  A chatbot, a combination of the words “chat” and “robot”, is a human-computer communication 
-system based on Artificial intelligence. In this communication, the computer is a system operating in 
-many fields, customized to do a specific job, such as answering questions directed to it by imitating 
-human speech, getting information from its user, or giving information to its user. [25] [11] [29]
-One of the most popular topic in artificial intelligence is computers' communication with 
-humans in a natural language. (i.e. chatbot)
-Expectation from a good artificial intelligence chatbot, which uses advanced machine learning 
-algorithm and techniques of natural language processing, is to understand and interpret the sentence 
-from its user's input firstly as words, then as a sentence, and finally at the semantic level. Thus, the 
-user's intent can be detected more accurately. If machine learning and techniques of natural language 
-processing do not use, then chatbot can respond incorrectly, especially in extreme cases like very 
-complex sentences which ultimately causes failed human-computer communication. [23]
-Chatbots must fulfil the qualifications where they work, they must have the knowledge of their 
-working domains just like humans.
-Chatbots are very user-friendly and time savers. Users do not have to waste time in queues 
-waiting to get service. In addition, chatbots may be responding faster than humans and are available 
-for 7/24. Chatbot-using institutions and organizations expenditures decrease because of the less 
-requirement of manpower. With the advantages of chatbot usage, its usage is increasing day by day. 
-According to the 2022 Intercom Chatbot Trends Report, chatbots are mostly used on sales teams. 
-However, chatbots are also used very significantly among marketing, customer services, customer 
-supports, hiring, and feedback teams. [20] [21] [22]
+    A chatbot, a combination of the words “chat” and “robot”, is a human-computer communication 
+    system based on Artificial intelligence. In this communication, the computer is a system operating in 
+    many fields, customized to do a specific job, such as answering questions directed to it by imitating 
+    human speech, getting information from its user, or giving information to its user. [25] [11] [29]
+    One of the most popular topic in artificial intelligence is computers' communication with 
+    humans in a natural language. (i.e. chatbot)
+    Expectation from a good artificial intelligence chatbot, which uses advanced machine learning 
+    algorithm and techniques of natural language processing, is to understand and interpret the sentence 
+    from its user's input firstly as words, then as a sentence, and finally at the semantic level. Thus, the 
+    user's intent can be detected more accurately. If machine learning and techniques of natural language 
+    processing do not use, then chatbot can respond incorrectly, especially in extreme cases like very 
+    complex sentences which ultimately causes failed human-computer communication. [23]
+    Chatbots must fulfil the qualifications where they work, they must have the knowledge of their 
+    working domains just like humans.
+    Chatbots are very user-friendly and time savers. Users do not have to waste time in queues 
+    waiting to get service. In addition, chatbots may be responding faster than humans and are available 
+    for 7/24. Chatbot-using institutions and organizations expenditures decrease because of the less 
+    requirement of manpower. With the advantages of chatbot usage, its usage is increasing day by day. 
+    According to the 2022 Intercom Chatbot Trends Report, chatbots are mostly used on sales teams. 
+    However, chatbots are also used very significantly among marketing, customer services, customer 
+    supports, hiring, and feedback teams. [20] [21] [22]
 
   * ## 3.2 History of Chatbot
 
-  Chatbot, which is a trend nowadays, is based on the question “Can Machines Think?” by Alan Turing 
-in 1950. According to Turing's paper The Imitation Game which was published on 19 October 1950 in 
-the philosophy journal Mind's 236th volume, computers can imitate humans, even think like humans, 
-and humans cannot accept this fact easily. [26] Alan Turing also suggested a concept called Turing 
-Test. Turing Test is a criterion that can be passed when a human and a computer communicate if the 
-human cannot understand the responder is whether human or not. [23] [11]
-The first concrete example of chatbot history is Eliza, the work of MIT Professor Joseph 
-Weizenbaum in 1966. Eliza was basically created to imitate a psychotherapist. Eliza, which is 
-completely away from artificial intelligence, machine learning, and natural language processing 
-methods, responded to the input sentence according to the words in the user's input, in accordance with 
-its working principle and rules. [27] [11]
-After ELIZA, chatbot development continued. In 1972, Stanford University psychiatrist 
-Kenneth Colby created PARRY, a bot masquerading as a paranoid schizophrenic. Parry, who has 
-many similarities with Eliza in terms of working principles, came together on ARPANET at the ICOC 
-conference in 1973 and as a result, it was observed that both chatbots could not behave like human 
-beings because they were deprived of artificial intelligence. [28]
-Although there were a lot of variations of chatbots, one of the most popular was A.L.I.C.E. 
-(Artificial Linguistic Internet Computer Entity). Alice was a famous chatbot that used rule-based 
-pattern-matching methods, nevertheless, it became popular and even affected popular culture.
-At the start of the 21st century, big technology companies started to invest more in chatbots. 
-Microsoft published SmartChild which is now called the pioneer of the nowadays virtual assistant. As 
-the year passed by, hardware technologies like GPU advanced which ultimately caused Neural 
-Network based Artificial Intelligent to rise. These improvements ultimately caused big technology 
-companies to create virtual assistants.
-These assistants were chatbots with the ability to make daily life easier and understand their 
-user's preferences to recommend according to them.
-Siri, Alexa, Cortana, and Google Assistant are modern life's most famous virtual assistants that 
-were created by Apple, Amazon, Microsoft, and Google respectively. These assistants uses advanced 
-NLP techniques with extensive language support, they use big data and advanced Natural Language 
-Generation techniques. Besides that, in order to recommend its user, they might use advanced 
-Reinforced Learning, and Pattern Matching techniques to make a correct recommendation. [29] [33] 
-[34]
+    Chatbot, which is a trend nowadays, is based on the question “Can Machines Think?” by Alan Turing 
+    in 1950. According to Turing's paper The Imitation Game which was published on 19 October 1950 in 
+    the philosophy journal Mind's 236th volume, computers can imitate humans, even think like humans, 
+    and humans cannot accept this fact easily. [26] Alan Turing also suggested a concept called Turing 
+    Test. Turing Test is a criterion that can be passed when a human and a computer communicate if the 
+    human cannot understand the responder is whether human or not. [23] [11]
+    The first concrete example of chatbot history is Eliza, the work of MIT Professor Joseph 
+    Weizenbaum in 1966. Eliza was basically created to imitate a psychotherapist. Eliza, which is 
+    completely away from artificial intelligence, machine learning, and natural language processing 
+    methods, responded to the input sentence according to the words in the user's input, in accordance with 
+    its working principle and rules. [27] [11]
+    After ELIZA, chatbot development continued. In 1972, Stanford University psychiatrist 
+    Kenneth Colby created PARRY, a bot masquerading as a paranoid schizophrenic. Parry, who has 
+    many similarities with Eliza in terms of working principles, came together on ARPANET at the ICOC 
+    conference in 1973 and as a result, it was observed that both chatbots could not behave like human 
+    beings because they were deprived of artificial intelligence. [28]
+    Although there were a lot of variations of chatbots, one of the most popular was A.L.I.C.E. 
+    (Artificial Linguistic Internet Computer Entity). Alice was a famous chatbot that used rule-based 
+    pattern-matching methods, nevertheless, it became popular and even affected popular culture.
+    At the start of the 21st century, big technology companies started to invest more in chatbots. 
+    Microsoft published SmartChild which is now called the pioneer of the nowadays virtual assistant. As 
+    the year passed by, hardware technologies like GPU advanced which ultimately caused Neural 
+    Network based Artificial Intelligent to rise. These improvements ultimately caused big technology 
+    companies to create virtual assistants.
+    These assistants were chatbots with the ability to make daily life easier and understand their 
+    user's preferences to recommend according to them.
+    Siri, Alexa, Cortana, and Google Assistant are modern life's most famous virtual assistants that 
+    were created by Apple, Amazon, Microsoft, and Google respectively. These assistants uses advanced 
+    NLP techniques with extensive language support, they use big data and advanced Natural Language 
+    Generation techniques. Besides that, in order to recommend its user, they might use advanced 
+    Reinforced Learning, and Pattern Matching techniques to make a correct recommendation. [29] [33] 
+    [34]
 
   * ## 3.3 Chatbot Methods
 
@@ -363,57 +388,57 @@ Reinforced Learning, and Pattern Matching techniques to make a correct recommend
 
   * ## 3.4 Turkish Chatbots
 
-  The grammatical construction of the language which will be used in chatbots, is very important. 
-Difficulty and strategy to create chatbot can vary between languages. 
-Creating a Turkish Chatbot poses a challenge due to the general Turkish language structure 
-and syntax. It is difficult to create the morphological structure of Turkish, which is an agglutinative 
-language. Although there are many studies on chatbot, studies which is specific to the Turkish 
-language are fewer than European languages. In addition to that, datasets are also fewer in Turkish 
-Language. Because of this lack of dataset and technical literature problem which is essential for NLP 
-and Machine Learning, difficulties can be encountered in the Turkish chatbot development. [30]
-Some studies used for Turkish NLP applications are listed below. [31] [32]
+    The grammatical construction of the language which will be used in chatbots, is very important. 
+    Difficulty and strategy to create chatbot can vary between languages. 
+    Creating a Turkish Chatbot poses a challenge due to the general Turkish language structure 
+    and syntax. It is difficult to create the morphological structure of Turkish, which is an agglutinative 
+    language. Although there are many studies on chatbot, studies which is specific to the Turkish 
+    language are fewer than European languages. In addition to that, datasets are also fewer in Turkish 
+    Language. Because of this lack of dataset and technical literature problem which is essential for NLP 
+    and Machine Learning, difficulties can be encountered in the Turkish chatbot development. [30]
+    Some studies used for Turkish NLP applications are listed below. [31] [32]
 
-  * Zemberek 
+    • Zemberek 
 
-  * Kemal Oflazer's command line parser
+    • Kemal Oflazer's command line parser
 
-  * Olcay Taner Yıldız's NLP Toolkit
+    • Olcay Taner Yıldız's NLP Toolkit
 
-  * Haşim Sak's morphological parser and disambiguator.
+    • Haşim Sak's morphological parser and disambiguator.
 
-  * Çağrı Çöltekin's TRmorph.
+    • Çağrı Çöltekin's TRmorph.
 
-  * Ali Ok's trnltk-java
+    • Ali Ok's trnltk-java
 
-  * ITU Turkish NLP pipeline
+    • ITU Turkish NLP pipeline
 
-  * TS Corpus provides variety of Turkish linguistic corpora and online NLP tools.
+    • TS Corpus provides variety of Turkish linguistic corpora and online NLP tools.
 
-  * Harun Reşit Zafer's nuve
+    • Harun Reşit Zafer's nuve
 
-  * Deniz Yüret's deasciifier and disambiguator.
+    • Deniz Yüret's deasciifier and disambiguator.
 
-  * Odtü-Sabancı Tree-bank
+    • Odtü-Sabancı Tree-bank
 
-  * Weka, Open-NLP, NLTK, Stanford NLP and many recent Neural Network based tools 
-  (TensorFlow, Pytorch etc.) can be trained for Turkish.
+    • Weka, Open-NLP, NLTK, Stanford NLP and many recent Neural Network based tools 
+    (TensorFlow, Pytorch etc.) can be trained for Turkish.
 
     > ### 3.4.1 Related Works
 
     > ### 3.4.1.1 Turkish Venue Recommendation Chatbot
 
     This study contains venue recommendation chatbot application for users on both Android and iOS 
-platforms [4]. It uses Seq2Seq learning method for proposed approach and Dialogflow framework 
-which is used to build natural language comprehension and conversation management features.
+    platforms [4]. It uses Seq2Seq learning method for proposed approach and Dialogflow framework 
+    which is used to build natural language comprehension and conversation management features.
 
     > ### 3.4.1.2 Turkish Chatbot Developed for Urban Transportation
 
     This study contains a chatbot for users to help urban transportation service (sample bus transportation 
-lines) of Aydın. It is a rule-based chatbot having morphophonological analysis[ 5]. This chatbot can 
-handle dialogues either vocally or textually with its speech-to-text and text-to-speech capabilities. It 
-attempts to respond to each input question by looking up in a list of candidate informative sentences. 
-The appropriate answer sentence for a given question is determined by looking up in the appropriate 
-list of informative sentences.
+    lines) of Aydın. It is a rule-based chatbot having morphophonological analysis[ 5]. This chatbot can 
+    handle dialogues either vocally or textually with its speech-to-text and text-to-speech capabilities. It 
+    attempts to respond to each input question by looking up in a list of candidate informative sentences. 
+    The appropriate answer sentence for a given question is determined by looking up in the appropriate 
+    list of informative sentences.
 
 # 4. Conclusion
 
