@@ -3,7 +3,7 @@
 
 # Contents
 
-[Abstract](#abstract-1)
+[Abstract](#abstract)
 
 [1. Introduction](#1-introduction)
 
@@ -82,6 +82,7 @@ be used in the project will be taken from the Çankaya University website and wi
 frequently asked questions. Unlike other chatbots, questions and answers will be processed in Turkish 
 language. We aim to provide users with consultancy about our university and to have information 
 instantly accessible with our chatbot.
+
 Keywords: Natural Language Processing, Artificial Intelligence, Machine Learning, Chatbot
 
 # Öz
@@ -99,6 +100,7 @@ sitesinden alınacak olup sıkça sorulan sorular baz alınacaktır. Diğer sohb
 sorular ve verilen cevaplar Türkçe dilinde işlenecektir. Bu sohbet robotu sayesinde kullanıcılara 
 üniversitemizle alakalı danışmanlık sağlayabilmek ve bilgilerin anında erişilebilir olmasını 
 hedefliyoruz.
+
 Anahtar Kelimeler: Doğal Dil İşlemesi, Yapay Zeka, Makine Öğrenmesi, Sohbet Robotu
 
 # 1. Introduction
