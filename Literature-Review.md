@@ -195,19 +195,14 @@ steps.[9][10]
     > ### 2.2.1 Sentiment Analysis
 
     Sentiment Analysis determines whether the sentence is positive, negative or neutral in meaning.
-
 “This chatbot app is ineffectual.” - Negative Sentence
-
 “This chatbot app works, I guess.” - Neutral Sentence
-
 “This chatbot app is great, it works perfectly.” - Positive Sentence
 
     > ### 2.2.2 Tokenization
 
     Tokenization implies the process of divide sentences into words (tokens). 
-
 Text: “When can I start my internship?”
-
 Tokens: {when, can, I, start, my, internship}
 
     > ### 2.2.3 Stop Word Removal
@@ -215,31 +210,23 @@ Tokens: {when, can, I, start, my, internship}
     It is the method we use for words that are not predicted to have much meaning in the texts. These 
 words mean almost nothing on their own. The text is cleaned by removing the words that are 
 ineffective in our texts.[11]
-
 Some stop words for Turkish language are “bazı”, “bu”, “de”.
-
 Some stop words for English language are “the”, “a”, “an”.
 
     > ### 2.2.4 Keyword Extraction
 
     Keyword extraction is a method to extract the significant word (keyword) using AI and machine 
 learning. 
-
 Text: “When can I start my internship?”
-
 Keywords: “start”, “internship”
 
     > ### 2.2.5 Stemming
 
     Stemming is used to remove postfixes and prefixes to reach the root of the word which is the main 
 meaning part of a word.[12]
-
 List of Words: “Affection, Affects, Affecting, Affected, Affecting” 
-
 Root Word: “Affect”
-
 List of Words: “Çiçekçi, Çiçeğe, Çiçeği, Çiçekte, Çiçekten”
-
 Root Word: “Çiçek”
 
     > ### 2.2.6 Lemmatization
