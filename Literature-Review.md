@@ -3,7 +3,7 @@
 
 # Contents
 
-## [Abstract](#abstract-1)
+[Abstract](#abstract-1)
 
 [1. Introduction](#1-introduction)
 
