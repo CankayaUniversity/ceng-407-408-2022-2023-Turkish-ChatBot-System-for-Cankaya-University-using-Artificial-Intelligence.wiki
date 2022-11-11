@@ -49,21 +49,21 @@
 
     > [3.3.4 Machine Learning Chatbots](#334-machine-learning-chatbots)
 
-    > 3.3.5 Hybrid Model Chatbots
+    > [3.3.5 Hybrid Model Chatbots](#335-hybrid-model-chatbots)
 
-    > 3.3.6 Voice Chatbots
+    > [3.3.6 Voice Chatbots](#336-voice-chatbots)
 
-  * 3.4 Turkish Chatbots
+  * [3.4 Turkish Chatbots](#34-turkish-chatbots)
 
-    > 3.4.1 Related Works
+    > [3.4.1 Related Works](#341-related-works)
 
-      > 3.4.1.1 Turkish Venue Recommendation Chatbot
+    > [3.4.1.1 Turkish Venue Recommendation Chatbot](#3411-turkish-venue-recommendation-chatbot)
 
-      > 3.4.1.2 Turkish Chatbot Developed for Urban Transportation
+    > [3.4.1.2 Turkish Chatbot Developed for Urban Transportation](#3412-turkish-chatbot-developed-for-urban-transportation)
 
-4. Conclusion
+[4. Conclusion](#4-conclusion)
 
-References
+[References](#references)
 
 ***
 ***
@@ -117,3 +117,15 @@ References
     > ### 3.3.5 Hybrid Model Chatbots
 
     > ### 3.3.6 Voice Chatbots
+
+  * ## 3.4 Turkish Chatbots
+
+    > ### 3.4.1 Related Works
+
+    > ### 3.4.1.1 Turkish Venue Recommendation Chatbot
+
+    > ### 3.4.1.2 Turkish Chatbot Developed for Urban Transportation
+
+# 4. Conclusion
+
+# References
