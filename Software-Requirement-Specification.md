@@ -117,6 +117,7 @@ Developers: responsible for designing, implementing and , documenting the chatbo
 End users: individuals who will use the chatbot to access information about the university, including students, staff, and members of the general public.
 
   *## 2.3 Assumptions and Dependencies
+
 Assumptions:
 --*The chatbot will be trained on a comprehensive and accurate data set provided by Çankaya University
 --*The chatbot will be able to understand and respond to user questions in Turkish using NLP and language model technology.
