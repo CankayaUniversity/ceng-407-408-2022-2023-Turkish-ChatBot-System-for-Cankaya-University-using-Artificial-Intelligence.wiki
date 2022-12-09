@@ -257,23 +257,69 @@ The minimum requirements required to use the Turkish Chatbot System, which was d
 
   > ### 3.4.1 Portability
 
+The Turkish Chatbot System for Çankaya University is available 24/7 at www.cankaya.edu.tr.
+
   > ### 3.4.2 Performance
+
+The Turkish chatbot system, which belongs to Çankaya University, is designed to answer questions about Çankaya University.
+
+The chatbot must be able to correctly understand the question its user is asking.
+
+The chatbot should be able to correctly interpret the sentence written by the user, even if there is a typo or expression disorder in the sentence.
+
+It should return the most appropriate answer to the question asked to its user.
+
+It is expected that the answer to the question asked will be returned in approximately 5-7 seconds.
 
   > ### 3.4.3 Usability
 
+With the use of Çankaya University chatbot, you can easily start communication by typing the answers to all the questions you want to learn about Çankaya University in the chat section of the website.
+
   > ### 3.4.4 Adaptability
+
+In the Turkish chatbot system, users can access what they are wondering about Çankaya University with the help of a chatbot, within the scope of updating the dataset so that they can answer the questions of Çankaya University with up-to-date information.
 
   > ### 3.4.5 Scalability
 
+While calculating the scability of the application, a server planning will be made according to the traffic received by the site and the potential number that can use the site. As a result of this calculation, the most optimal result will be preferred and the application will be implemented.
+
   > ### 3.4.6 Data Integrity
 
-* ## 3.5 Safety Requirement
+One of the most basic goals is for the chatbot to correctly understand the question from its user.
+
+Thus, the preprocessing part of nlp projects covers an important part.
+
+* ## 3.5 Security Requirement
+
+Security, which is the most important part of any software, is also of great importance for the chatbot system.
+
+Like any software, the chatbot system may have security vulnerabilities.
+
+As we discuss chatbot security, we'll begin the review with these questions:
+
+1. What environment is used to build the chatbot?
+
+2. Where is the chatbot hosted?
+
+3. What are the security features of technology on which the chatbot is built?
+
+The AI-based Turkish chatbot system developed specifically for Çankaya University does not authorize the user within itself, that is, it does not request any login before communicating with the chatbot, so there is no need for security scanning such as authentication and authorization that may occur.
+
+There are many options for hosting chatbots, from public cloud to private cloud and on-premises (on-premises / on-premises). Special investigations will be made for these cases as well.
+
+Using a Web Application Firewall (WAF) can protect websites from malicious traffic and malicious requests. It can help prevent bad bots from injecting malicious code into chatbot's iframe.
+
+Starting a new chat every time, the user refreshes the page and assigning different session IDs can provide security in the privacy area.
+The most important point is that there should be no security vulnerability on the basis of the platform on which the Turkish chatbot will be integrated.
+
 
 # 4.REFERENCES
 
 [1] IEEE Std 830™-1998(R2009) Recommended Practice for Software Requirements Specifications.
 
 [2] LIDDY, Elizabeth D. Natural language processing. 2001.
+
+[3] https://botpress.com/blog/chatbot-security
 ***
 ***
 [If you want to see our detailed Literature Review, you can click on here! ]()
