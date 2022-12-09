@@ -246,6 +246,11 @@ End users: individuals who will use the chatbot to access information about the 
 
 * ## 3.3 Performance Requirement
 
+The minimum requirements required to use the Turkish Chatbot System, which was developed specifically for Çankaya University, in the most effective way are as follows:
+Web: To use it on the web, it is sufficient to enter the Çankaya University website.
+Android : Android 4.1 and higher
+
+
 * ## 3.4 Software System Attributes
 
   > ### 3.4.1 Portability
