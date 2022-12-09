@@ -80,7 +80,7 @@ This Software Requirements Specifications document outlines the functional and n
   The scope of this project is to develop a chatbot system that will assist people by providing information and answering questions related to Çankaya University in the Turkish language.It will be used by people interested in the university, such as students, faculty, staff, and members of the general public and will be a valuable resource for anyone interested in the university and its programs, services, and activities. It will provide a convenient and user-friendly way such as website or mobile app for users to get the information they need and will enhance the university's ability to serve its community.
 
   The project will also include the necessary testing and evaluation of the Chatbot to ensure that it meets the specified requirements and performs as intended. This will involve a combination of automated testing and manual testing, using a variety of test cases and scenarios to verify the functionality and accuracy of the Chatbot.
-The project will be completed in a timely and cost-effective manner, within the constraints and assumptions outlined in the SRS document. The end result will be a functional and user-friendly Turkish chatbot system for Çankaya University. The actors in this System are the people and organizations who will interact with the Turkish Chatbot System. These are: 
+The project will be completed in a timely and cost-effective manner, within the constraints and assumptions outlined in the SRS document. The end result will be a functional and user-friendly Turkish chatbot system for Çankaya University. The actors in this System are the people and organizations who will interact with the Turkish Chatbot System. These are:
 
   The Chatbot: The chatbot system is the main actor in the project, as it is the computer program that will simulate and process human written conversation in the Turkish language. The chatbot system will be accessed by users through a user-friendly interface, such as a website or mobile app.
   
@@ -109,7 +109,7 @@ The project will be completed in a timely and cost-effective manner, within the 
 | User interface (UI) | The portion of a software application that is visible and interactive to the user  |
 | End users | Individuals who will use the chatbot to access information about the university, including students, staff, and members of the general public.  |
 | Agile |  Software development approaches that employ continual planning, learning, improvement, team collaboration, evolutionary development, and early delivery. |
-|  |   |
+| Software Development Kit (SDK) | It is an installable package which consists of several software development tools.  |
 |  |   |
 |  |   |
 
@@ -187,13 +187,62 @@ End users: individuals who will use the chatbot to access information about the 
 
   > ### 3.1.1 User Interfaces
 
+  This chatbot system can be worked on both android app and web browser. The user enters the question s/he wants to enter in the reserved textbox area and reads it from the chat screen reserved for reading the questions s/he wrote, and answers received from the artificial intelligence.
+
   > ### 3.1.2 Hardware Interfaces
+
+  The product can work on a smartphone, a laptop, a computer or a tablet which can be connected to internet using wireless or wired network connection.
 
   > ### 3.1.3 Software Interfaces
 
+  Programming language Python, HTML, CSS, JavaScript are mainly used during the development process of the platform. Android version 4.1 or higher software development kits (SDKs) will be used.
+
+
   > ### 3.1.4 Communications Interfaces
 
+  The system may lead the users to another pages, that belongs to Çankaya University server in order to provide more knowledge relevant to the question of the user. 
+
 * ## 3.2 Functional Requirements
+
+  ![Use case diagram (2)](https://user-images.githubusercontent.com/115302406/206778020-f4c17285-9eee-48f6-8046-cdd8d7192a41.png)
+
+  **Use Case Name:** ChatBot System Use Case
+
+  **Use Case Number:** UC01
+
+  **Primary Actor:** User
+
+  **Secondary Actor:** AI
+
+  **Use Case Description (Overview):**
+
+  UC01 use case describes the process of a user, such as a parent, student, or staff member of the       Çankaya University, asking a question to the chatbot system. The AI receives the question and returns an answer to the user. After providing a response, the AI asks the user if they are satisfied with the answer or if they require further clarification. Depending on the response of the user, the AI adjusts its behavior accordingly in order to provide the most accurate and helpful information. This process allows for an interactive and personalized experience for the user, ensuring that their needs are met, and their questions are answered to the best of the AI's abilities.
+
+  **Postconditions:** The user has an answer to the question.
+  
+  **Basic Flow:**
+    
+  - 1.1.  A user enters to the webpage of Çankaya University.
+     
+  - 1.2. The user sees a textbox on the webpage where they can ask a question to the AI.
+  
+  - 1.3.  The user asks a question to the AI by typing the question to reserved textbox space and    hits the “submit” button.
+  
+  -  1.4.  The AI receives the question and processes it semantically, using its natural language understanding capabilities to interpret the user's intent.
+   
+  - 1.5.  The AI generates an appropriate response to the user's question, which includes a text-based answer. <A1>
+ 
+  - 1.6.  The AI asks the user if the answer satisfies the question.
+  
+  - 1.7.  The user answers the questions by clicking “yes” or “no” button. <A2> <A3>
+
+  - 1.8. The AI continues to interact with the user and provide answers to their questions until they are satisfied or choose to end the conversation.
+
+    - <A1 – The AI may provide a link to give more information related to the relevant topic. >
+
+    - <A2 – The user clicks “yes” button. Then AI asks the satisfaction rate of the user on a scale of 1 to 5. >
+
+    - <A3 – The user clicks “no” button. The AI prompts the user to ask another question or to provide further clarification on their original question. >
 
 * ## 3.3 Performance Requirement
 
