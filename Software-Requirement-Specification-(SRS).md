@@ -89,7 +89,19 @@ The second part of the SRS Document furnishes important information about the ch
 The third part of the SRS Document provides a comprehensive and detailed description of the Turkish Chatbot including its features, performance, requirements and implementation plans. This part is a clear and detailed description of what the software must do and how it must do it. This helps the development team understand exactly what is expected of the software and ensures that they are working towards meeting those expectations.
 
 * ## 1.4 Glossary
-
+| TERM          | DEFINITION    |
+|:-------------:|:-------------:|
+| Natural Language Processing (NLP)    | The branch of artificial intelligence that focuses on the interactions between computers and humans using natural language. |
+| Chatbot    | A computer program that uses NLP techniques to simulate and process human written conversation.       |
+| User interface | The means by which users interact with a computer program or system.  |
+| Stakeholder | A person or group that has an interest in or is affected by the outcome of a project.  |
+| Data set |  A collection of data used to train a machine learning model, such as the chatbot |
+| User interface (UI) | The portion of a software application that is visible and interactive to the user  |
+| End users | Individuals who will use the chatbot to access information about the university, including students, staff, and members of the general public.  |
+| Agile |  Software development approaches that employ continual planning, learning, improvement, team collaboration, evolutionary development, and early delivery. |
+|  |   |
+|  |   |
+|  |   |
 
 # 2. OVERALL DESCRIPTION
 
@@ -98,7 +110,8 @@ The third part of the SRS Document provides a comprehensive and detailed descrip
 The product perspective for the Turkish Chatbot System for Çankaya University describes the stand-alone nature of the chatbot system and the ways in which it will be accessed and used by users. The chatbot will be developed and maintained as a standalone system, with its own user interface and natural language processing capabilities. Users will be able to access the chatbot through a variety of methods, including web-based interfaces, mobile apps, and voice-activated assistants.
 In terms of development and maintenance, the chatbot will be built using state-of-the-art natural language processing and machine learning technologies. This will enable the chatbot to understand a wide range of user queries and provide accurate and relevant answers in Turkish. The chatbot will also be regularly updated with new information and features to ensure that it remains accurate and up-to-date.
 The chatbot will also be integrated with the university's existing systems and technologies. For example, the chatbot will be able to access information from the university's website and databases to provide users with the most up-to-date and accurate information possible. This integration will also allow the chatbot to provide personalized recommendations and advice to users based on their individual needs and interests.
-      > ###  2.1.1 Development Methodology
+
+      > ### 2.1.1 Development Methodology
 
 The development methodology for the Turkish Chatbot System for Çankaya University will be based on a combination of agile software development methodologies and cutting-edge natural language processing and machine learning technologies. This approach will allow the development team to quickly and efficiently build and iterate on the chatbot, ensuring that it is able to meet the needs of users and provide accurate and relevant answers in Turkish.
 Regarding specific tools and technologies, the development team will use a range of software development tools and libraries to build and maintain the chatbot. This may include tools for natural language processing, machine learning, and data management, as well as tools for building user interfaces and integrating the chatbot with the university's existing systems and technologies.
@@ -117,38 +130,46 @@ Staff: Staff members at Çankaya University, including administrative and suppor
 General public: Members of the general public who are interested in Çankaya University may also use the chatbot to access information about the university and its programs and services. This may include information on admissions, programs, events, and other aspects of the university.
 Overall, the user characteristics for the Turkish Chatbot System for Çankaya University will be diverse and varied, reflecting the wide range of individuals who may use the chatbot to access information about the university.
 
-      > ###  2.2.1 Participants
+      > ### 2.2.1 Participants
 
 Advisor: responsible for overseeing the development and deployment of the chatbot, including coordinating the work of the project team and ensuring that the project stays on track and within budget.
 Developers: responsible for designing, implementing and , documenting the chatbot, including selecting the appropriate NLP technology and appropriate method training the chatbot on the data set provided by Çankaya University and responsible for testing the chatbot to ensure that it functions correctly and provides accurate and up-to-date information to users.
 Çankaya University stakeholders: responsible for providing the data set for the chatbot and reviewing the chatbot's performance to ensure that it meets the university's needs and expectations.
 End users: individuals who will use the chatbot to access information about the university, including students, staff, and members of the general public.
 
-  *## 2.3 Assumptions and Dependencies
+  * ## 2.3 Assumptions and Dependencies
 
 Assumptions:
-    • The chatbot will be trained on a comprehensive and accurate data set provided by Çankaya University.
-    • The chatbot will be able to understand and respond to user questions in Turkish using NLP and language model technology.
-    • The chatbot will be accessible to users via a user-friendly interface, such as a website or mobile application.
-    • The chatbot will be able to provide accurate and up-to-date information to users in a timely manner.
+
+*     The chatbot will be trained on a comprehensive and accurate data set provided by Çankaya University.
+
+*     The chatbot will be able to understand and respond to user questions in Turkish using NLP and language model technology.
+
+*     The chatbot will be accessible to users via a user-friendly interface, such as a website or mobile application.
+
+*     The chatbot will be able to provide accurate and up-to-date information to users in a timely manner.
+
 
 Dependencies:
-    • The chatbot's performance and accuracy will depend on the quality of the data set provided by Çankaya University.
-    • The chatbot's ability to understand and respond to user questions in Turkish will depend on the effectiveness of the NLP and language model technology used.
-    • The chatbot's usability and user satisfaction will depend on the design of the user interface.
-The chatbot's success will depend on its ability to meet the needs and expectations of Çankaya University stakeholders and end users.
+
+*  The chatbot's performance and accuracy will depend on the quality of the data set provided by Çankaya University.
+
+*  The chatbot's ability to understand and respond to user questions in Turkish will depend on the effectiveness of the NLP and language model technology used.
+
+*  The chatbot's usability and user satisfaction will depend on the design of the user interface.
+*  The chatbot's success will depend on its ability to meet the needs and expectations of Çankaya University stakeholders and end users.
 
 # 3. REQUIREMENTS SPECIFICATION
 
 * ## 3.1 External Interface Requirements
 
-      > ###  3.1.1 User Interfaces
+      > ### 3.1.1 User Interfaces
 
-      > ###  3.1.2 Hardware Interfaces
+      > ### 3.1.2 Hardware Interfaces
 
-      > ###  3.1.3 Software Interfaces
+      > ### 3.1.3 Software Interfaces
 
-      > ###  3.1.4 Communications Interfaces
+      > ### 3.1.4 Communications Interfaces
 
 * ## 3.2 Functional Requirements
 
@@ -156,17 +177,17 @@ The chatbot's success will depend on its ability to meet the needs and expectati
 
 * ## 3.4 Software System Attributes
 
-      > ###  3.4.1 Portability
+      > ### 3.4.1 Portability
 
-      > ###  3.4.2 Performance
+      > ### 3.4.2 Performance
 
-      > ###  3.4.3 Usability
+      > ### 3.4.3 Usability
 
-      > ###  3.4.4 Adaptability
+      > ### 3.4.4 Adaptability
 
-      > ###  3.4.5 Scalability
+      > ### 3.4.5 Scalability
 
-      > ###  3.4.6 Data Integrity
+      > ### 3.4.6 Data Integrity
 
 * ## 3.5 Safety Requirement
 
