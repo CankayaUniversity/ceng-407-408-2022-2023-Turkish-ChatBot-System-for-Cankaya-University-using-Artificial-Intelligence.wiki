@@ -36,10 +36,10 @@
 ***
 # 1. INTRODUCTION
 * ## 1.1 Purpose
-  This document outlines the design of a chatbot system that is designed to help people by providing information and answering questions about Çankaya University in Turkish language. Its purpose is to provide a clear understanding of the system's architecture and design for the project manager and stakeholders, as well as technical guidance for the development team.
+  The purpose of this document is to outline the design of a chatbot system that is intended to assist people by providing information and answering questions about Çankaya University in Turkish. It aims to provide a clear understanding of the system's architecture and design for the project manager and stakeholders, as well as technical guidance for the development team.
 
 * ## 1.2 Scope of Project
-  Turkish Chatbot System is an AI chatbot that receives questions from users in Turkish, tries to understand the question, and provides appropriate answers. It does this by converting a Turkish sentence into a machine-friendly query, looking up the necessary information in a database to answer the question, and finally returning the answer in a natural language sentence. The main objective is to develop a web API that provides such a natural language query service. In addition, sample web or mobile interfaces will be created to demonstrate the use of the API. The goal is to provide a quick, convenient and user-friendly way for users to get the information they need and will enhance the university's ability to serve its community by providing a quick and easy way for users to access information about the university.
+  Turkish Chatbot System is an artificial intelligence chatbot that can understand and answer user questions in Turkish. It does this by converting Turkish sentences into machine-readable queries, searching for relevant information in a database, and providing responses in natural language. The main goal of the project is to create a web API that offers this natural language query service. Additionally, sample web or mobile interfaces will be developed to showcase the API's use. The overall aim is to offer a quick and easy way for users to access information about Çankaya University and enhance the university's ability to serve its community.
  
 * ## 1.3 Glossary
   | TERM          | DEFINITION    |
