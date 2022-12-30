@@ -19,13 +19,11 @@
 
   * [2.1 Class Diagram](#21-class-diagram)
 
-  * [2.2 Decomposite Diagram](#22-decomposite-diagram)
+  * [2.2 Data Flow Diagram](#22-data-flow-diagram)
 
-  * [2.3 Data Flow Diagram](#23-data-flow-diagram)
+  * [2.3 Activity Diagram](#23-activity-diagram)
 
-  * [2.4 Activity Diagram](#24-activity-diagram)
-
-  * [2.5 Sequence Diagram](#25-sequence-diagram)
+  * [2.4 Sequence Diagram](#24-sequence-diagram)
 
 [3. USER INTERFACE DESIGN](#3-user-interface-design)
 
@@ -47,8 +45,9 @@
   | TERM          | DEFINITION    |
   |:-------------:|:-------------|
   | Chatbot    | A computer program that uses NLP techniques to simulate and process human written conversation.       |
-  |  |   |
-  |  |   |
+  | Artificial intelligence (AI) | The ability of a computer or machine to perform tasks that typically require human-like intelligence|
+  | Machine learning (ML) |  A type of AI that involves training a computer or machine to improve its performance on a specific task through experience, without explicitly programming it. |
+  | Natural language processing (NLP)   | A type of AI that involves the ability to understand, interpret, and generate human language       |
 
 * ## 1.4 Overview of the Document
   The SDD begins with an introduction to the project, including a description of the project's purpose, scope, and motivation for this project.
@@ -70,17 +69,15 @@
 
 ![classssssdiooo](https://user-images.githubusercontent.com/109507959/210112405-0cc21f7b-c253-4fa8-80eb-a26073160c8e.PNG)
 
-* ## 2.2 Decomposite Diagram
+* ## 2.2 Data Flow Diagram
 
-* ## 2.3 Data Flow Diagram
+* ## 2.3 Activity Diagram
 
-* ## 2.4 Activity Diagram
-
-In figure 4, activity diagram is shown.
+In figure 3, activity diagram is shown.
 
 ![Activity_Diagram](https://user-images.githubusercontent.com/90690325/210106784-c99b4863-60f9-474a-a87a-b02e7decd435.png)
 
-* ## 2.5 Sequence Diagram
+* ## 2.4 Sequence Diagram
 
 ![Sequence diagram for chatbot](https://user-images.githubusercontent.com/115302406/210111288-f8ccb846-9552-4677-99a9-c652a86c6d62.png)
 
