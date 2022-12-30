@@ -32,12 +32,7 @@ about the university.
 * ## 1.2 Scope of Project
   The scope of the Turkish Chatbot System for Çankaya University project includes the development and implementation of a chatbot system that can assist users by providing information and answering questions related to the university in the Turkish language. The chatbot will be available through a convenient platform, such as a website or mobile app, and will be accessible to students, faculty, staff, and members of the general public.
 
-  The chatbot will be able to provide information about the university's programs, services, and activities, as well as general information about the university. It will also be able to handle a variety of user queries and requests for information, such as asking about class schedules, campus facilities, and admissions procedures.
-
-  The project will also include testing and evaluation of the chatbot system to ensure that it meets the specified requirements and performs as intended. This will involve both automated testing and manual testing, using a variety of test cases and scenarios to verify the functionality and accuracy of the chatbot.
-
-  Finally, the project will result in the deployment of the chatbot system on a convenient platform, such as a website or mobile app, and the provision of user support and maintenance as needed.
-
+ 
 * ## 1.3 Glossary
   | TERM          | DEFINITION    |
   |:-------------:|:-------------|
