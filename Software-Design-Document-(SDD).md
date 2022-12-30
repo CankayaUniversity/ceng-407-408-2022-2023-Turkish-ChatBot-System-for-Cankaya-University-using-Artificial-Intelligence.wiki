@@ -18,9 +18,13 @@
 [2. SOFTWARE ARCITECTURE](#1-software-architecture)
 
   * [2.1 Class Diagram](#21-class-diagram)
+
   * [2.2 Decomposite Diagram](#22-decomposite-diagram)
+
   * [2.3 Data Flow Diagram](#23-data-flow-diagram)
+
   * [2.4 Activity Diagram](#24-activity-diagram)
+
   * [2.5 Sequence Diagram](#24-sequence-diagram)
 
 
