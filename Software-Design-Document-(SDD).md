@@ -48,7 +48,10 @@
   |  |   |
   |  |   |
 * ## 1.4 Overview of the Document
-  The SDD begins with an introduction to the project, including a description of the project's purpose, scope, and goals. Then it goes on various diagrams that used to illustrate the design and architecture of the chatbot system, as well as the relationships between different components and how they interact.
+  The SDD begins with an introduction to the project, including a description of the project's purpose, scope, and motivation for this project.
+  In the second part, various diagrams is used to illustrate the design and architecture of the chatbot system, as well as the relationships between different components and how they interact
+  Third part ​describes the user interface of the sample applications.
+  Final section of the document includes a cross reference that links components and data structures to the requirements specified in the Software Requirements Specifications document
 
 * ## 1.5 Motivation
 
