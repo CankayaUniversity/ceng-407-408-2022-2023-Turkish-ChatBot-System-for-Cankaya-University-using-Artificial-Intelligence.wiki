@@ -67,7 +67,8 @@
 # 2. SOFTWARE ARCITECTURE
 * ## 2.1 Class Diagram
 
-![classssssdiooo](https://user-images.githubusercontent.com/109507959/210112405-0cc21f7b-c253-4fa8-80eb-a26073160c8e.PNG)
+![class_diagram](https://user-images.githubusercontent.com/109507959/210112979-1882bc94-23b8-4b1e-bfcc-58e043db5566.PNG)
+
 
 * ## 2.2 Data Flow Diagram
 
