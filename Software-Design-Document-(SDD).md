@@ -29,7 +29,9 @@
 
 [3. USER INTERFACE DESIGN](#3-user-interface-design)
 
-[4. REFERENCES](#4-references)
+[4. REQUIREMENTS MATRIX](#4-requirements-matrix)
+
+[5. REFERENCES](#5-references)
 
 
 ***
@@ -47,11 +49,15 @@
   | Chatbot    | A computer program that uses NLP techniques to simulate and process human written conversation.       |
   |  |   |
   |  |   |
+
 * ## 1.4 Overview of the Document
   The SDD begins with an introduction to the project, including a description of the project's purpose, scope, and motivation for this project.
-  In the second part, various diagrams is used to illustrate the design and architecture of the chatbot system, as well as the relationships between different components and how they interact
+
+  In the second part, various diagrams is used to illustrate the design and architecture of the chatbot system, as well as the relationships between different components and how they interact.
+
   Third part ​describes the user interface of the sample applications.
-  Final section of the document includes a cross reference that links components and data structures to the requirements specified in the Software Requirements Specifications document
+
+  Final section of the document includes a cross reference that links components and data structures to the requirements specified in the Software Requirements Specifications document.
 
 * ## 1.5 Motivation
 
@@ -72,4 +78,6 @@
 
 # 3. USER INTERFACE DESIGN
 
-# 4. REFERENCES
+# 4. REQUIREMENTS MATRIX
+
+# 5. REFERENCES
