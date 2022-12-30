@@ -15,7 +15,7 @@
 
   * [1.5 Motivation](#15-motivation)
 
-[2. SOFTWARE ARCITECTURE](#1-software-architecture)
+[2. SOFTWARE ARCITECTURE](#2-software-architecture)
 
   * [2.1 Class Diagram](#21-class-diagram)
 
@@ -25,7 +25,11 @@
 
   * [2.4 Activity Diagram](#24-activity-diagram)
 
-  * [2.5 Sequence Diagram](#24-sequence-diagram)
+  * [2.5 Sequence Diagram](#25-sequence-diagram)
+
+[3. USER INTERFACE DESIGN](#3-user-interface-design)
+
+[4. REFERENCES](#4-references)
 
 
 ***
@@ -37,10 +41,6 @@ University in the Turkish language. The chatbot will be a valuable resource for 
 interested in the university and its programs, services, and activities. It will provide a convenient and user-friendly way for users to get the 
 information they need and will enhance the university's ability to serve its community by providing a quick and easy way for users to access information 
 about the university.
-
-  The chatbot will be thoroughly tested and evaluated to ensure that it meets the specified requirements and performs as intended. This will involve a combination of automated testing and manual testing, using a variety of test cases and scenarios to verify the functionality and accuracy of the chatbot.
-
-  The end result of the project will be a functional and user-friendly Turkish chatbot system for Çankaya University that can be used by the various actors and it will be available through a convenient platform, such as a website or mobile app, and will be an important resource for anyone interested in Çankaya University and its programs, services, and activities.
 
 * ## 1.2 Scope of Project
   The scope of the Turkish Chatbot System for Çankaya University project includes the development and implementation of a chatbot system that can assist users by providing information and answering questions related to the university in the Turkish language. The chatbot will be available through a convenient platform, such as a website or mobile app, and will be accessible to students, faculty, staff, and members of the general public.
@@ -59,8 +59,6 @@ about the university.
 
   The need for the chatbot system arises from the fact that Çankaya University is a large and complex institution with a wide range of programs, services, and activities, and it can be challenging for users to find the information they need or to navigate the various resources that are available. The chatbot system will provide a single, convenient point of access for users to get the information they need, and will be able to handle a wide range of queries and requests for information.
 
-  The target audience for the chatbot system is students, faculty, staff, and members of the general public who are interested in Çankaya University and its programs, services, and activities. The chatbot system will be designed to meet the needs and requirements of these users, and will be accessible through a convenient platform, such as a website or mobile app.
-
   The benefits of the chatbot system will be numerous. For students, faculty, and staff, the chatbot will provide a quick and easy way to get the information they need, reducing the time and effort required to find and access resources. For members of the general public, the chatbot will provide a convenient way to learn about the university and its programs, services, and activities, making it easier for them to engage with the university and its community. Overall, the chatbot system will be an important resource for anyone interested in Çankaya University and its programs, services, and activities, and will enhance the university's ability to serve its community.
 
 # 2. SOFTWARE ARCITECTURE
@@ -73,3 +71,7 @@ about the university.
 * ## 2.4 Activity Diagram
 
 * ## 2.5 Sequence Diagram
+
+# 3. USER INTERFACE DESIGN
+
+# 4. REFERENCES
