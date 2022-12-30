@@ -79,7 +79,8 @@ In figure 4, activity diagram is shown.
 ![Activity_Diagram](https://user-images.githubusercontent.com/90690325/210106784-c99b4863-60f9-474a-a87a-b02e7decd435.png)
 
 * ## 2.5 Sequence Diagram
-![Sequence diagram for chatbot](https://user-images.githubusercontent.com/115302406/210111158-b28a48cf-5965-4a02-89c9-cd338ca2aa77.png)
+
+![Sequence diagram for chatbot](https://user-images.githubusercontent.com/115302406/210111288-f8ccb846-9552-4677-99a9-c652a86c6d62.png)
 
 # 3. USER INTERFACE DESIGN
 
