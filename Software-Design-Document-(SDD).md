@@ -40,10 +40,10 @@ about the university.
 
 * ## 1.3 Glossary
   | TERM          | DEFINITION    |
-|:-------------:|:-------------|
-| Chatbot    | A computer program that uses NLP techniques to simulate and process human written conversation.       |
-|  |   |
-|  |   |
+  |:-------------:|:-------------|
+  | Chatbot    | A computer program that uses NLP techniques to simulate and process human written conversation.       |
+  |  |   |
+  |  |   |
 * ## 1.4 Overview of the Document
   The SDD begins with an introduction to the project, including a description of the project's purpose, scope, and goals. Then it goes on various diagrams that used to illustrate the design and architecture of the chatbot system, as well as the relationships between different components and how they interact.
 
