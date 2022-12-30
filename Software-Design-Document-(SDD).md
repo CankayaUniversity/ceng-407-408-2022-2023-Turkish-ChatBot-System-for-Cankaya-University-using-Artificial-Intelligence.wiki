@@ -36,15 +36,10 @@
 ***
 # 1. INTRODUCTION
 * ## 1.1 Purpose
-  The purpose of this project is to develop a chatbot system that will assist people by providing information and answering questions related to Çankaya 
-University in the Turkish language. The chatbot will be a valuable resource for students, faculty, staff, and members of the general public who are 
-interested in the university and its programs, services, and activities. It will provide a convenient and user-friendly way for users to get the 
-information they need and will enhance the university's ability to serve its community by providing a quick and easy way for users to access information 
-about the university.
+  This document outlines the design of a chatbot system that is designed to help people by providing information and answering questions about Çankaya University in Turkish language. Its purpose is to provide a clear understanding of the system's architecture and design for the project manager and stakeholders, as well as technical guidance for the development team.
 
 * ## 1.2 Scope of Project
-  The scope of the Turkish Chatbot System for Çankaya University project includes the development and implementation of a chatbot system that can assist users by providing information and answering questions related to the university in the Turkish language. The chatbot will be available through a convenient platform, such as a website or mobile app, and will be accessible to students, faculty, staff, and members of the general public.
-
+  Turkish Chatbot System is an AI chatbot that receives questions from users in Turkish, tries to understand the question, and provides appropriate answers. It does this by converting a Turkish sentence into a machine-friendly query, looking up the necessary information in a database to answer the question, and finally returning the answer in a natural language sentence. The main objective is to develop a web API that provides such a natural language query service. In addition, sample web or mobile interfaces will be created to demonstrate the use of the API. The goal is to provide a quick, convenient and user-friendly way for users to get the information they need and will enhance the university's ability to serve its community by providing a quick and easy way for users to access information about the university.
  
 * ## 1.3 Glossary
   | TERM          | DEFINITION    |
