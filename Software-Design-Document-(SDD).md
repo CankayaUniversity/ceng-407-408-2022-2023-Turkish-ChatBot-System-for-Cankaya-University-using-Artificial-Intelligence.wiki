@@ -15,6 +15,15 @@
 
   * [1.5 Motivation](#15-motivation)
 
+[2. SOFTWARE ARCITECTURE](#1-software-architecture)
+
+  * [2.1 Class Diagram](#21-class-diagram)
+  * [2.2 Decomposite Diagram](#22-decomposite-diagram)
+  * [2.3 Data Flow Diagram](#23-data-flow-diagram)
+  * [2.4 Activity Diagram](#24-activity-diagram)
+  * [2.5 Sequence Diagram](#24-sequence-diagram)
+
+
 ***
 ***
 # 1. INTRODUCTION
@@ -49,3 +58,14 @@ about the university.
   The target audience for the chatbot system is students, faculty, staff, and members of the general public who are interested in Çankaya University and its programs, services, and activities. The chatbot system will be designed to meet the needs and requirements of these users, and will be accessible through a convenient platform, such as a website or mobile app.
 
   The benefits of the chatbot system will be numerous. For students, faculty, and staff, the chatbot will provide a quick and easy way to get the information they need, reducing the time and effort required to find and access resources. For members of the general public, the chatbot will provide a convenient way to learn about the university and its programs, services, and activities, making it easier for them to engage with the university and its community. Overall, the chatbot system will be an important resource for anyone interested in Çankaya University and its programs, services, and activities, and will enhance the university's ability to serve its community.
+
+# 2. SOFTWARE ARCITECTURE
+* ## 2.1 Class Diagram
+
+* ## 2.2 Decomposite Diagram
+
+* ## 2.3 Data Flow Diagram
+
+* ## 2.4 Activity Diagram
+
+* ## 2.5 Sequence Diagram
