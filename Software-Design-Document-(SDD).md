@@ -74,7 +74,7 @@
 
 * ## 2.4 Activity Diagram
 
-In figure 3, activity diagram is stated.
+In figure 4, activity diagram is shown.
 
 ![Activity_Diagram](https://user-images.githubusercontent.com/90690325/210106784-c99b4863-60f9-474a-a87a-b02e7decd435.png)
 
