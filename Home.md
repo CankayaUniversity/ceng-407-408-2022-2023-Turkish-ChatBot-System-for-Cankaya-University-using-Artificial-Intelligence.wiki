@@ -18,7 +18,8 @@ Contents:
 * [Project Work Plan]
 * [Literature Review]
 * [Software Requirement Specification (SRS)]
-* [Our Webpage]
+* [Project Webpage]
+* [Software Design Document (SDD)]
 
 [@aydandemirbuken]: <https://github.com/aydandemirbuken>
 [@mozgeuzun]: <https://github.com/mozgeuzun>
@@ -30,4 +31,5 @@ Contents:
 [Project Work Plan]: <https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Work-Plan>
 [Literature Review]: <https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Literature-Review>
 [Software Requirement Specification (SRS)]: https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Software-Requirement-Specification-(SRS)
-[Our Webpage]: <https://turkishaichatbot.wixsite.com/turkishaichatbot>
+[Project Webpage]: <https://turkishaichatbot.wixsite.com/turkishaichatbot>
+[Software Design Document (SDD)]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Software-Design-Document-(SDD)>
