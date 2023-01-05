@@ -15,7 +15,7 @@
 
   * [1.5 Motivation](#15-motivation)
 
-[2. SOFTWARE ARCITECTURE](#2-software-architecture)
+[2. SOFTWARE ARCHITECTURE](#2-software-architecture)
 
   * [2.1 Class Diagram](#21-class-diagram)
 
@@ -64,7 +64,7 @@
 
   The benefits of the chatbot system will be numerous. For students, faculty, and staff, the chatbot will provide a quick and easy way to get the information they need, reducing the time and effort required to find and access resources. For members of the general public, the chatbot will provide a convenient way to learn about the university and its programs, services, and activities, making it easier for them to engage with the university and its community. Overall, the chatbot system will be an important resource for anyone interested in Çankaya University and its programs, services, and activities, and will enhance the university's ability to serve its community.
 
-# 2. SOFTWARE ARCITECTURE
+# 2. SOFTWARE ARCHITECTURE
 * ## 2.1 Class Diagram
 
 ![class_diagram](https://user-images.githubusercontent.com/109507959/210112979-1882bc94-23b8-4b1e-bfcc-58e043db5566.PNG)
