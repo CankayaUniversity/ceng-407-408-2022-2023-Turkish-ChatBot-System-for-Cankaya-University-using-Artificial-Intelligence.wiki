@@ -20,6 +20,7 @@ Contents:
 * [Software Requirement Specification (SRS)]
 * [Project Webpage]
 * [Software Design Document (SDD)]
+* [Project Report]
 
 [@aydandemirbuken]: <https://github.com/aydandemirbuken>
 [@mozgeuzun]: <https://github.com/mozgeuzun>
