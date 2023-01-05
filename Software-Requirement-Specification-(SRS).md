@@ -287,7 +287,7 @@ While calculating the scability of the application, a server planning will be ma
 
 One of the most basic goals is for the chatbot to correctly understand the question from its user.
 
-Thus, the preprocessing part of nlp projects covers an important part.
+Thus, the preprocessing part of NLP projects covers an important part.
 
 * ## 3.5 Security Requirement
 
