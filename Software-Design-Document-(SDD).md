@@ -67,26 +67,45 @@
 # 2. SOFTWARE ARCHITECTURE
 * ## 2.1 Class Diagram
 
-![class_diagram](https://user-images.githubusercontent.com/109507959/210112979-1882bc94-23b8-4b1e-bfcc-58e043db5566.PNG)
+<p align="center">
+  <img width="600" height="800" src="https://user-images.githubusercontent.com/109507959/210112979-1882bc94-23b8-4b1e-bfcc-58e043db5566.PNG">
+  <p align="center">Figure 1: Class Diagram</p>
+</p>
 
 * ## 2.2 Data Flow Diagram
-![DFD Chatbot](https://user-images.githubusercontent.com/104909907/210856229-15d7a163-d4fa-4eb2-b45e-6b55207825b9.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/104909907/210856229-15d7a163-d4fa-4eb2-b45e-6b55207825b9.png">
+  <p align="center">Figure 2: Data Flow Diagram</p>
+</p>
 
 * ## 2.3 Activity Diagram
 
-![activity_diagram](https://user-images.githubusercontent.com/90690325/210865551-4a3861e7-fd50-417d-a122-d569765007d7.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/90690325/210865551-4a3861e7-fd50-417d-a122-d569765007d7.png">
+  <p align="center">Figure 3: Activity Diagram</p>
+</p>
 
 * ## 2.4 Sequence Diagram
 
-![Sequence diagram for chatbot](https://user-images.githubusercontent.com/115302406/210111288-f8ccb846-9552-4677-99a9-c652a86c6d62.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/115302406/210111288-f8ccb846-9552-4677-99a9-c652a86c6d62.png">
+  <p align="center">Figure 4: Sequence Diagram</p>
+</p>
+
 
 # 3. USER INTERFACE DESIGN
 
-![sonnnnn](https://user-images.githubusercontent.com/109507959/210111744-8c758bc2-62e2-4298-93a4-342cc3a27ec3.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/109507959/210111744-8c758bc2-62e2-4298-93a4-342cc3a27ec3.png">
+  <p align="center">Figure 5: User Interface</p>
+</p>
 
 
 # 4. REQUIREMENTS MATRIX
 
-![image](https://user-images.githubusercontent.com/115302406/210867354-28b1ff92-1b29-4964-b132-a5d49778f4e7.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/115302406/210867354-28b1ff92-1b29-4964-b132-a5d49778f4e7.png">
+  <p align="center">Figure 6: Requirement Matrix</p>
+</p>
 
 # 5. REFERENCES
