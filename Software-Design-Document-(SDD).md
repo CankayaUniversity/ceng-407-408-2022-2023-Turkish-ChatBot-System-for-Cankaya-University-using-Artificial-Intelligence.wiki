@@ -68,6 +68,8 @@
 * ## 2.1 Class Diagram
 
 ![class_diagram](https://user-images.githubusercontent.com/109507959/210112979-1882bc94-23b8-4b1e-bfcc-58e043db5566.PNG)
+![Figure 1: Class Diagram](https://user-images.githubusercontent.com/109507959/210112979-1882bc94-23b8-4b1e-bfcc-58e043db5566.PNG)
+
 
 
 * ## 2.2 Data Flow Diagram
