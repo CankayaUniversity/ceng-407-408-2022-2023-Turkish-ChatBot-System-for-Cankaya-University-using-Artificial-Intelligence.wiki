@@ -342,6 +342,14 @@ Turkish language.
     Generation techniques. Besides that, in order to recommend its user, they might use advanced 
     Reinforced Learning, and Pattern Matching techniques to make a correct recommendation. [29] [33] 
     [34]
+    OpenAI is a research organization that aims to promote and develop friendly artificial intelligence in a responsible way. The organization was 
+    founded in 2015 by a group of high-profile tech entrepreneurs, including Elon Musk and Sam Altman, with the goal of advancing AI research in a way 
+    that benefits humanity as a whole.
+    As for GPT-3, it is a state-of-the-art language processing artificial intelligence developed by OpenAI. It has the ability to generate human-like 
+    text and can be fine-tuned for a variety of language tasks, such as translation, summarization, and question answering. GPT-3 works by predicting the 
+    next word in a sequence based on the words that come before it. It does this using a combination of machine learning techniques, including deep 
+    learning, which involves training a large neural network on a large dataset. The neural network is able to learn patterns and relationships in the 
+    data, which it can then use to generate text that is similar to human writing.
 
   * ## 3.3 Chatbot Methods
 
