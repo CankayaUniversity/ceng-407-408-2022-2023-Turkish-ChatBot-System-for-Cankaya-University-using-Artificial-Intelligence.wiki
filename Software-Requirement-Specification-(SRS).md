@@ -305,11 +305,6 @@ As we discuss chatbot security, we'll begin the review with these questions:
 
 The AI-based Turkish chatbot system developed specifically for Çankaya University does not authorize the user within itself, that is, it does not request any login before communicating with the chatbot, so there is no need for security scanning such as authentication and authorization that may occur.
 
-There are many options for hosting chatbots, from public cloud to private cloud and on-premises (on-premises / on-premises). Special investigations will be made for these cases as well.
-
-Using a Web Application Firewall (WAF) can protect websites from malicious traffic and malicious requests. It can help prevent bad bots from injecting malicious code into chatbot's iframe.
-
-Starting a new chat every time, the user refreshes the page and assigning different session IDs can provide security in the privacy area.
 The most important point is that there should be no security vulnerability on the basis of the platform on which the Turkish chatbot will be integrated.
 
 
