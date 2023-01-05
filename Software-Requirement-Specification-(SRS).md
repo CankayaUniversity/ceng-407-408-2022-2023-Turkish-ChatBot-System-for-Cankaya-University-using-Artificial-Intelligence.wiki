@@ -293,7 +293,7 @@ Thus, the preprocessing part of NLP projects covers an important part.
 
 Security, which is the most important part of any software, is also of great importance for the chatbot system.
 
-The AI-based Turkish chatbot system developed specifically for Çankaya University does not authorize the user within itself, that is, it does not request any login before communicating with the chatbot, so there is no need for security scanning such as authentication and authorization that may occur.
+The AI-based Turkish chatbot system developed specifically for Çankaya University does not authorize the user within itself, that is, it does not request any login before communicating with the chatbot, so there is no need for security scanning such as authentication and authorization that may occur. [37]
 
 The most important point is that there should be no security vulnerability on the basis of the platform on which the Turkish chatbot will be integrated.
 
