@@ -34,3 +34,4 @@ Contents:
 [Software Requirement Specification (SRS)]: https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Software-Requirement-Specification-(SRS)
 [Project Webpage]: <https://turkishaichatbot.wixsite.com/turkishaichatbot>
 [Software Design Document (SDD)]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Software-Design-Document-(SDD)>
+[Project Report]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Report>
