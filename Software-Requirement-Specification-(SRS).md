@@ -293,16 +293,6 @@ Thus, the preprocessing part of nlp projects covers an important part.
 
 Security, which is the most important part of any software, is also of great importance for the chatbot system.
 
-Like any software, the chatbot system may have security vulnerabilities.
-
-As we discuss chatbot security, we'll begin the review with these questions:
-
-1. What environment is used to build the chatbot?
-
-2. Where is the chatbot hosted?
-
-3. What are the security features of technology on which the chatbot is built?
-
 The AI-based Turkish chatbot system developed specifically for Çankaya University does not authorize the user within itself, that is, it does not request any login before communicating with the chatbot, so there is no need for security scanning such as authentication and authorization that may occur.
 
 The most important point is that there should be no security vulnerability on the basis of the platform on which the Turkish chatbot will be integrated.
