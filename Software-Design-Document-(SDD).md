@@ -71,6 +71,7 @@
 
 
 * ## 2.2 Data Flow Diagram
+![DFD Chatbot](https://user-images.githubusercontent.com/104909907/210856229-15d7a163-d4fa-4eb2-b45e-6b55207825b9.png)
 
 * ## 2.3 Activity Diagram
 
