@@ -77,7 +77,8 @@
 
 In figure 3, activity diagram is shown.
 
-![Activity_Diagram](https://user-images.githubusercontent.com/90690325/210106784-c99b4863-60f9-474a-a87a-b02e7decd435.png)
+![activity_diagram](https://user-images.githubusercontent.com/90690325/210865551-4a3861e7-fd50-417d-a122-d569765007d7.png)
+
 
 * ## 2.4 Sequence Diagram
 
