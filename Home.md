@@ -21,6 +21,7 @@ Contents:
 * [Project Webpage]
 * [Software Design Document (SDD)]
 * [Project Report]
+* [Project Presentation 407]
 
 [@aydandemirbuken]: <https://github.com/aydandemirbuken>
 [@mozgeuzun]: <https://github.com/mozgeuzun>
@@ -35,3 +36,4 @@ Contents:
 [Project Webpage]: <https://turkishaichatbot.wixsite.com/turkishaichatbot>
 [Software Design Document (SDD)]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Software-Design-Document-(SDD)>
 [Project Report]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Report>
+[Project Presentation 407]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Presentation-407>
