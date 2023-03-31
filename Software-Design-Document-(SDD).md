@@ -96,7 +96,7 @@
 # 3. USER INTERFACE DESIGN
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/109507959/210111744-8c758bc2-62e2-4298-93a4-342cc3a27ec3.png">
+  <img src="https://user-images.githubusercontent.com/104909907/229211846-515ba843-5fc0-4e04-845a-174994fa7e90.jpeg">
   <p align="center">Figure 5: User Interface</p>
 </p>
 
