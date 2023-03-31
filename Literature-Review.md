@@ -441,7 +441,9 @@ Turkish language.
 
       Also the graphic which is in below shows that GPT-4 3-shot accuracy on MMLU across languages. []
 
-           <img width="476" alt="gpt" src="https://user-images.githubusercontent.com/90690325/229221193-d0cd2f13-ad94-46fd-a36f-59c4273233b6.png">
+      
+<img width="476" alt="gpt" src="https://user-images.githubusercontent.com/90690325/229221578-15505618-a053-46c5-a5b0-01e976da0bfb.png">
+
 
     > ### 3.4.1 Related Works
 
