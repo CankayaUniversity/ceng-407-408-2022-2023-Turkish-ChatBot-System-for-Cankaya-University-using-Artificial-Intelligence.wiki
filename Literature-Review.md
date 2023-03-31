@@ -441,6 +441,8 @@ Turkish language.
 
       Also the graphic which is in below shows that GPT-4 3-shot accuracy on MMLU across languages. []
 
+     ![GPT-4 3-shot accuracy on MMLU across languages Diagram(1)](https://user-images.githubusercontent.com/90690325/229222857-526eba44-be79-4daf-a713-83a0cd5d7b35.png)
+
      • BERT (Bidirectional Encoder Representations from Transformers) is a pre-trained language model that has been shown to perform exceptionally well in various natural language processing (NLP) tasks, such as text classification, question-answering, and named entity recognition. It has also been used as a base for building chatbots in different languages, including Turkish.
 
       A BERT-based Turkish chatbot involves training a BERT model on a Turkish-specific dataset using transfer learning, which involves updating the pre-trained BERT model with task-specific information. The fine-tuned BERT model can then be used in a chatbot pipeline that includes intent classification, entity extraction, dialogue management, and response generation. [][]
