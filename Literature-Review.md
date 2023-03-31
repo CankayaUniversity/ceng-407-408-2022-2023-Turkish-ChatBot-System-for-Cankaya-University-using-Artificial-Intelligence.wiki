@@ -439,13 +439,13 @@ Turkish language.
     like text in response to given prompts. While these models have been primarily trained on English data, there is growing interest in adapting them 
     to other languages, including Turkish.
 
-      Also the graphic which is in below shows that GPT-4 3-shot accuracy on MMLU across languages. []
+      Also the graphic which is in below shows that GPT-4 3-shot accuracy on MMLU across languages. [39]
 
      ![GPT-4 3-shot accuracy on MMLU across languages Diagram(1)](https://user-images.githubusercontent.com/90690325/229222857-526eba44-be79-4daf-a713-83a0cd5d7b35.png)
 
      • BERT (Bidirectional Encoder Representations from Transformers) is a pre-trained language model that has been shown to perform exceptionally well in various natural language processing (NLP) tasks, such as text classification, question-answering, and named entity recognition. It has also been used as a base for building chatbots in different languages, including Turkish.
 
-      A BERT-based Turkish chatbot involves training a BERT model on a Turkish-specific dataset using transfer learning, which involves updating the pre-trained BERT model with task-specific information. The fine-tuned BERT model can then be used in a chatbot pipeline that includes intent classification, entity extraction, dialogue management, and response generation. [][]
+      A BERT-based Turkish chatbot involves training a BERT model on a Turkish-specific dataset using transfer learning, which involves updating the pre-trained BERT model with task-specific information. The fine-tuned BERT model can then be used in a chatbot pipeline that includes intent classification, entity extraction, dialogue management, and response generation. [40][41]
 
       The BERT pipeline for a Turkish chatbot typically involves the following steps:
 
@@ -601,6 +601,12 @@ Bogazici University” (2018)
 [37] https://www.deepset.ai/blog/metrics-to-evaluate-a-question-answering-system
 
 [38] https://medium.com/swlh/rank-aware-recsys-evaluation-metrics-5191bba16832
+
+[39] https://openai.com/research/gpt-4
+
+[40] https://towardsdatascience.com/language-understanding-with-bert-c17a453ada1a
+
+[41] https://huggingface.co/savasy/bert-base-turkish-squad
 ***
 ***
 [If you want to see our detailed Literature Review, you can click on here! ](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/files/9993179/Turkish_Chatbot_System_5.5.pdf)
