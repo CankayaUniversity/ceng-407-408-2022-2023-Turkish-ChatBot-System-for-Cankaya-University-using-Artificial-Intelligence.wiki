@@ -444,6 +444,23 @@ Turkish language.
       
 <img width="476" alt="gpt" src="https://user-images.githubusercontent.com/90690325/229221578-15505618-a053-46c5-a5b0-01e976da0bfb.png">
 
+     • BERT (Bidirectional Encoder Representations from Transformers) is a pre-trained language model that has been shown to perform exceptionally well in various natural language processing (NLP) tasks, such as text classification, question-answering, and named entity recognition. It has also been used as a base for building chatbots in different languages, including Turkish.
+
+      A BERT-based Turkish chatbot involves training a BERT model on a Turkish-specific dataset using transfer learning, which involves updating the pre-trained BERT model with task-specific information. The fine-tuned BERT model can then be used in a chatbot pipeline that includes intent classification, entity extraction, dialogue management, and response generation. [][]
+
+      The BERT pipeline for a Turkish chatbot typically involves the following steps:
+
+     1.	Data Collection and Preprocessing: Collect a dataset of Turkish text and preprocess it by cleaning and normalizing the text, removing stop words, and stemming or lemmatizing the words. This step is essential to ensure that the input data is standardized and can be effectively used to train the BERT model.
+
+     2.	BERT Training: Train a BERT model using the preprocessed data. The model can be trained using unsupervised or supervised learning techniques depending on the availability of labeled data.
+
+     3.	Intent Classification: Once the BERT model is trained, it can be used for intent classification. This step involves identifying the intent of the user's message, i.e., what the user is trying to accomplish. A classifier can be used that takes the BERT embeddings as input and outputs the intent label.
+
+     4.	Entity Extraction: After identifying the intent, the chatbot needs to extract any relevant entities from the user's message. This step can be done using Named Entity Recognition (NER) techniques.
+
+     5.	Dialogue Management: Once the intent and entities are identified, the chatbot needs to decide what to say next. This is where dialogue management comes in. The chatbot needs to be programmed with a set of rules or a decision tree to determine the appropriate response to the user's message.
+
+     6.	Response Generation: Finally, the chatbot needs to generate a response based on the rules or decision tree in the previous step. The response can be generated using a pre-defined template or by generating natural language text using a language model.
 
     > ### 3.4.1 Related Works
 
