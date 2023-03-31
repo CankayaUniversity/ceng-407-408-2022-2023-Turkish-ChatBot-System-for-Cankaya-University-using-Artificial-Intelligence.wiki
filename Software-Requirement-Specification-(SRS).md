@@ -200,7 +200,7 @@ End users: individuals who will use the chatbot to access information about the 
 
   > ### 3.1.4 Communications Interfaces
 
-  The system may lead the users to another pages, that belongs to Çankaya University server in order to provide more knowledge relevant to the question of the user. 
+  The system will be capable of providing us with email and telephone information promptly upon request. 
 
 * ## 3.2 Functional Requirements
 
