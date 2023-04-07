@@ -64,26 +64,47 @@
 
 * ## 1.2 Overview
 
+Turkish Chatbot System For Çankaya University Using Artificial Intelligence that can provide users with information about the internship for the Computer Engineering Department. This chatbot will be based on frequently asked questions and will be able to process questions and answers in Turkish. The SRS document contained a description of the system's use case. The system will be tested according to these features in different scenarios.
+
 * ## 1.3 Scope of the Document
+
+The SRS document outlines the test plan for the system, which includes the use cases, requirements matrix, and design specifications. The upcoming sections will detail how the test cases will be carried out and what criteria will be used to evaluate their success
 
 * ## 1.4 Terminology
 
-
 # 2. FEATURES TO BE TESTED
 
-* ## 2.1 Product Perspective
+The Features to be Tested section of this test plan outlines the specific criterias that will be used to evaluate the functionality and performance of Turkish Chatbot System for Çankaya University. In order to ensure that the chatbot meets expectations, a number of features will be tested. Each feature will be evaluated using a set of predefined test cases that will assess the chatbot's performance and identify any issues or areas for improvement. The goal of these tests is to ensure that the chatbot is functioning correctly, providing helpful information, and meeting the needs of its users. 
 
-  > ### 2.1.1 Development Methodology
-     
-* ## 2.2 User Characteristic
+* ## 2.1 Understanding Questions
+     The Turkish Chatbot for Çankaya University domain must be able to understand all Turkish questions asked. Even if the user asks multiple questions in one message or a typo has been made or variations in expressions. Understanding all kinds of Turkish questions is expected although questions are not related to Çankaya University domain.
 
-  > ### 2.2.1 Participants
+* ## 2.2 Answering to the User
+The system must meet user requests by answering questions asked. It also can provide necessary links when necessary. After every “User Satisfaction Survey”, the system must check its responses.
 
-* ## 2.3 Assumptions and Dependencies
+* ## 2.3 Responding in Time
+The chatbot system must respond in a specific time domain since users may get bored or may think the chatbot will not answer due to systematic or network problems. 
 
- 
+* ## 2.4 User Satisfaction
+  At the end of every conversation, the chatbot shall ask if the user is satisfied with the answer. If the user specifies that s/he is happy with the answer, the system will assume the answer was correct and meet the user's needs. If the user specifies that s/he is not happy with the answer, the system must answer with an updated response next time.
+
 # 3. FEATURES NOT TO BE TESTED
 
+Stress Testing: Performance of the chatbot under stressful conditions, such as a sudden surge in user traffic or unexpected server downtime will not be tested. So, behavior of the chatbot under different stress conditions such as how it behaves and whether it is able to recover quickly and continue providing a good user experience will not be determined.
+Load Testing: The chatbot will not be examined under high loads of user requests. The system could have been tested with a large number of simultaneous user requests to determine how it responds and whether it is able to handle the load without crashing or experiencing performance issues.
+
+Capacity Testing: The ability of chatbot to handle a high volume of user requests over an extended period of time will not be evaluated as well. The maximum capacity of the chatbot and whether it can maintain its performance over time without degrading or slowing down will not be determined.
+
+Stability Testing: The stability of the chatbot under different conditions, such as varying user traffic or network connectivity issues will not be tested.  
+
+Endurance Testing: The chatbot's performance will not be tested over an extended period of time, such as 24 or 48 hours. The system will not be tested to determine whether it can maintain its performance and stability over an extended period of use without experiencing any issues.
+
 # 4.ITEM PASS/FAIL CRITERIA
+In order for the project to be successful, it is expected to give an accurate and explanatory answer to the questions to be asked for the internship programs of the computer engineering department of Çankaya University.
+
+* ## 4.1 Exit Criteria
+* 100% of the test cases are executed.
+* 95% of the test cases passed.
+* All High and Medium Priority test cases passed.
 
 # 5.REFERENCES
