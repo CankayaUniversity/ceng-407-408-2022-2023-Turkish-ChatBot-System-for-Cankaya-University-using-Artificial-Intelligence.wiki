@@ -21,23 +21,24 @@
 
   * [2.3 Responding in Time](#23-responding-in-time)
 
-  * [2.2 User Satisfaction](#22-user-satisfaction)
+  * [2.4 User Satisfaction](#22-user-satisfaction)
 
 [3. FEATURES NOT TO BE TESTED](#3-features-not-to-be-tested)
 [4. ITEM PASS/FAIL CRITERIA](#4-item-pass-fail-criteria)
-  * [4.1  Exit Criteria](#31-exit-criteria)
+  * [4.1  Exit Criteria](#41-exit-criteria)
 [5. REFERENCES](#5-references)
 [6. TEST DESIGN SPECIFICATIONS](#6-test-design-specifications)
   * [6.1 Understanding Questions](#61-understanding-questions)
     > [6.1.1 Subparts of Features to Be Tested](#611-subparts-of-features-to-be-tested)
      > [6.1.1.1 Understanding All Questions](#6111-understanding-all-questions)
      > [6.1.1.2 Understanding Despite Typos or Expression Disorder](#6112-understanding-despite-typos-or-expression-disorder)
- 
+    > [6.1.2 Test Cases](#612-test-cases)
+
   * [6.2 Answering to the User](#62-understanding-questions)
     > [6.2.1 Subparts of Features to Be Tested](#621-subparts-of-features-to-be-tested)
      > [6.2.1.1 Accuracy of Answers](#6211-accuracy-of-answers)
      > [6.2.1.2 Answer Changing](#6212-answer-changing)
-    > [6.2.1 Test Cases](#621-test-cases)
+    > [6.2.2 Test Cases](#622-test-cases)
 
   * [6.3 Responding in Time](#63-understanding-questions)
     > [6.3.1 Subparts of Features to Be Tested](#631-subparts-of-features-to-be-tested)
@@ -52,6 +53,7 @@
   * [6.5 Working on Different Environments](#65-working-on-different-environments)
     > [6.5.1 Subparts of Features to Be Tested](#651-subparts-of-features-to-be-tested)
      > [6.5.1.1 Working on Web Browser](#6511-working-on-web-browser)
+     > [6.5.1.2 Working on Devices](#6511-working-on-devices)
     > [6.5.2 Test Cases](#652-test-cases)
 
 [7. DETAIL TEST CASES](#7-detail-test-cases)
@@ -91,6 +93,7 @@ The chatbot system must respond in a specific time domain since users may get bo
 # 3. FEATURES NOT TO BE TESTED
 
 Stress Testing: Performance of the chatbot under stressful conditions, such as a sudden surge in user traffic or unexpected server downtime will not be tested. So, behavior of the chatbot under different stress conditions such as how it behaves and whether it is able to recover quickly and continue providing a good user experience will not be determined.
+
 Load Testing: The chatbot will not be examined under high loads of user requests. The system could have been tested with a large number of simultaneous user requests to determine how it responds and whether it is able to handle the load without crashing or experiencing performance issues.
 
 Capacity Testing: The ability of chatbot to handle a high volume of user requests over an extended period of time will not be evaluated as well. The maximum capacity of the chatbot and whether it can maintain its performance over time without degrading or slowing down will not be determined.
@@ -108,3 +111,61 @@ In order for the project to be successful, it is expected to give an accurate an
 * All High and Medium Priority test cases passed.
 
 # 5.REFERENCES
+# 6.TEST DESIGN SPECIFICATIONS
+
+* ## 6.1 Understanding Questions
+>### 6.1.1 Subparts of Features to Be Tested
+>#### 6.1.1.1 Understanding All Questions
+
+Chatbot must be able to understand and answer all questions asked although questions are from different domains. To test this, a set of questions will be asked at the same time, and the chatbot's ability to respond to each question will be evaluated.
+
+>#### 6.1.1.2 Understanding Despite Typos or Expression Disorder
+
+Whether the chatbot is able to understand user questions despite typos or expression disorders will be tested. For that purpose, a set of questions will be asked with intentional typos or expression disorders, such as misspelled words or incorrect grammar. 
+
+>### 6.1.2 Test Cases
+
+In this section, Understanding Questions feature related test cases are listed.
+
+* ## 6.2 Answering to the User
+>### 6.2.1 Subparts of Features to Be Tested
+>#### 6.2.1.1 Accuracy of Answers
+
+The system should provide correct answers to its users. Also, answers shall be up-to-date. So, this test case will evaluate whether the chatbot is providing accurate answers to user questions. To test this, a variety of questions can be asked of the chatbot and the responses can be compared to known correct answers. Any discrepancies or inaccuracies in the chatbot's responses should be documented and addressed.
+
+>#### 6.2.1.2 Answer Changing
+
+This test case will evaluate whether the chatbot is able to adjust its response if a user indicates that they are not satisfied with the initial answer. To test this, the chatbot can be asked a question and if the user indicates that they are not satisfied with the response, the chatbot should be able to provide a revised answer that better addresses the user's needs when the same question is asked.
+
+>### 6.2.2 Test Cases
+
+* ## 6.3 Responding in Time
+>### 6.3.1 Subparts of Features to Be Tested
+>#### 6.3.1.1 Response Time
+
+This test case will evaluate the chatbot's response time, which refers to the amount of time it takes for the chatbot to provide a response after a user has asked a question. In the SRS document, it is specified as the chatbot system should respond in 7 seconds. To test this, a variety of questions will be asked to the chatbot and the time it takes for the chatbot to respond will be recorded. Any issues or delays in response time will be documented and addressed. 
+
+>### 6.3.2 Test Cases
+
+* ## 6.4 User Satisfaction
+>### 6.4.1 Subparts of Features to Be Tested
+>#### 6.4.1.1 Sending Satisfaction Survey to the User
+
+The chatbot system will send a survey at the end of every conversation. To check if the chatbot system sends a survey, multiple conversations will be examined.
+
+>### 6.4.2 Test Cases
+
+* ## 6.5 Working on Different Environments
+>### 6.5.1 Subparts of Features to Be Tested
+>#### 6.5.1.1 Working on Web Browser
+
+The chatbot system shall work on web browsers. 
+
+>#### 6.5.1.2 Working on Devices
+
+The chatbot system shall work on different kinds of devices such as smartphones, laptops, computers and tablets. 
+
+>### 6.5.2 Test Cases
+
+
+# 7.DETAIL TEST CASES
