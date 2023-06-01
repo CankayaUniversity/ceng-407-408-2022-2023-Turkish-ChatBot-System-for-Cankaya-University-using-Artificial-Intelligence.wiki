@@ -64,6 +64,10 @@
 
 * ## 1.1 Version Control
 
+| Version No | Description of Changes | Date        |
+|------------|-----------------------|-------------|
+| 1.0        | First Version         | April 6, 2023 |
+
 * ## 1.2 Overview
 
 Turkish Chatbot System For Çankaya University Using Artificial Intelligence that can provide users with information about the internship for the Computer Engineering Department. This chatbot will be based on frequently asked questions and will be able to process questions and answers in Turkish. The SRS document contained a description of the system's use case. The system will be tested according to these features in different scenarios.
