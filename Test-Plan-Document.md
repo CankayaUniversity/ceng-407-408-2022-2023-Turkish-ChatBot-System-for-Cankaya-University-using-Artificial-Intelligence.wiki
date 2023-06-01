@@ -25,6 +25,7 @@
  
   * [2.5 Working on Different Environments](#24-working-on-different-environments)
 
+  * [2.6 Availability](#25-availability)
 
 [3. FEATURES NOT TO BE TESTED](#3-features-not-to-be-tested)
 [4. ITEM PASS/FAIL CRITERIA](#4-item-pass-fail-criteria)
@@ -99,6 +100,9 @@ The Features to be Tested section of this test plan outlines the specific criter
 
 * ## 2.5 Working on Different Environments
   The chatbot system must work on different environments and devices since diversity on daily use technology devices and platforms are quite common.
+
+* ## 2.6 Availability
+  The system does not require any kind of information from its users. So, it provides service to all kinds of stakeholders like students, university staff and parents. Moreover, the system works 24/7 for service. So, users may ask questions everytime they want.
 
 # 3. FEATURES NOT TO BE TESTED
 
