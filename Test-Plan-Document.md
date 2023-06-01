@@ -22,6 +22,9 @@
   * [2.3 Responding in Time](#23-responding-in-time)
 
   * [2.4 User Satisfaction](#22-user-satisfaction)
+ 
+  * [2.5 Working on Different Environments](#24-working-on-different-environments)
+
 
 [3. FEATURES NOT TO BE TESTED](#3-features-not-to-be-tested)
 [4. ITEM PASS/FAIL CRITERIA](#4-item-pass-fail-criteria)
@@ -83,16 +86,19 @@ The SRS document outlines the test plan for the system, which includes the use c
 The Features to be Tested section of this test plan outlines the specific criterias that will be used to evaluate the functionality and performance of Turkish Chatbot System for Çankaya University. In order to ensure that the chatbot meets expectations, a number of features will be tested. Each feature will be evaluated using a set of predefined test cases that will assess the chatbot's performance and identify any issues or areas for improvement. The goal of these tests is to ensure that the chatbot is functioning correctly, providing helpful information, and meeting the needs of its users. 
 
 * ## 2.1 Understanding Questions
-     The Turkish Chatbot for Çankaya University domain must be able to understand all Turkish questions asked. Even if the user asks multiple questions in one message or a typo has been made or variations in expressions. Understanding all kinds of Turkish questions is expected although questions are not related to Çankaya University domain.
+  The Turkish Chatbot for Çankaya University domain must be able to understand all Turkish questions asked. Even if the user asks multiple questions in one message or a typo has been made or variations in expressions. Understanding all kinds of Turkish questions is expected although questions are not related to Çankaya University domain.
 
 * ## 2.2 Answering to the User
-The system must meet user requests by answering questions asked. It also can provide necessary links when necessary. After every “User Satisfaction Survey”, the system must check its responses.
+  The system must meet user requests by answering questions asked. It also can provide necessary links when necessary. After every “User Satisfaction Survey”, the system must check its responses.
 
 * ## 2.3 Responding in Time
-The chatbot system must respond in a specific time domain since users may get bored or may think the chatbot will not answer due to systematic or network problems. 
+  The chatbot system must respond in a specific time domain since users may get bored or may think the chatbot will not answer due to systematic or network problems. 
 
 * ## 2.4 User Satisfaction
   At the end of every conversation, the chatbot shall ask if the user is satisfied with the answer. If the user specifies that s/he is happy with the answer, the system will assume the answer was correct and meet the user's needs. If the user specifies that s/he is not happy with the answer, the system must answer with an updated response next time.
+
+* ## 2.5 Working on Different Environments
+  The chatbot system must work on different environments and devices since diversity on daily use technology devices and platforms are quite common.
 
 # 3. FEATURES NOT TO BE TESTED
 
