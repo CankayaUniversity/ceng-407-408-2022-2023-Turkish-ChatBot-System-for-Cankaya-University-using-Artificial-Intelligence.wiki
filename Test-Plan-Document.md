@@ -131,6 +131,11 @@ In order for the project to be successful, it is expected to give an accurate an
 * All High and Medium Priority test cases passed.
 
 # 5.REFERENCES
+
+[1] [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Software-Requirement-Specification-(SRS))
+
+[2] [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Software-Design-Document-(SDD))
+
 # 6.TEST DESIGN SPECIFICATIONS
 
 * ## 6.1 Understanding Questions
