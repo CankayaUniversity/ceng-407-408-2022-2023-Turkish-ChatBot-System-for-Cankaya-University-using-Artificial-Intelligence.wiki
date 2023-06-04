@@ -324,3 +324,20 @@ The chatbot needs to be capable of managing several conversations at once.
 | | [V01] Check response time.                                |
 | Cleanup                  | Close the web application.                              |
 
+| TC ID | US_SS                                                   |
+|-------|---------------------------------------------------------|
+| Purpose                  | Getting feedback.                                       |
+| Requirements             | After every conversation chatbot shall send a satisfaction survey to the user. Chatbot must arrange its answer if the user specified s/he is not happy with responses. |
+| Priority                 | High                                                    |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               |                                                         |
+| Setup                    | Web app must be provided.                               |
+| Procedure                |  [A01] Connect to the web app.
+| | [A02] Submit question.
+| | [A03] Wait for the answer.
+| Cleanup                  | [A04] Get the answer to the question asked.
+| | [A05] Answer satisfaction survey.
+| | [A06] Open a new conversation with chatbot.
+| | [A07] Ask the same question.
+| | [A08] Wait for an answer.
+| | [V] Get the answer.                                        |
