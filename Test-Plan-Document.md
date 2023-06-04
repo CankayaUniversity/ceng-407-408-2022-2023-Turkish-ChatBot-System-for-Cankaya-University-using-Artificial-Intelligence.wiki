@@ -82,6 +82,12 @@ The SRS document outlines the test plan for the system, which includes the use c
 
 * ## 1.4 Terminology
 
+| Acronym | Definition                        |
+|---------|----------------------------------|
+| SRS     | Software System Requirements     |
+| SDD     | Software Design Document         |
+
+
 # 2. FEATURES TO BE TESTED
 
 The Features to be Tested section of this test plan outlines the specific criterias that will be used to evaluate the functionality and performance of Turkish Chatbot System for Çankaya University. In order to ensure that the chatbot meets expectations, a number of features will be tested. Each feature will be evaluated using a set of predefined test cases that will assess the chatbot's performance and identify any issues or areas for improvement. The goal of these tests is to ensure that the chatbot is functioning correctly, providing helpful information, and meeting the needs of its users. 
