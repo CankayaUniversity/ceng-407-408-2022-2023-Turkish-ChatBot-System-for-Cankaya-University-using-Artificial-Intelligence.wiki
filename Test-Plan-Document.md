@@ -259,8 +259,7 @@ The chatbot needs to be capable of managing several conversations at once.
 | Estimated Time Needed    | Under 10 seconds                                       |
 | Dependency               |                                                         |
 | Setup                    | Web app must be provided.                               |
-| Procedure                | 
-| - [A01] Connect to the web application.
+| Procedure                | - [A01] Connect to the web application.
  || - [A02] Submit the question.
  || - [V01] Wait for the answer.                               |
 | Cleanup                  | Close the web application.                              |
