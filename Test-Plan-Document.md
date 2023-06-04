@@ -341,3 +341,89 @@ The chatbot needs to be capable of managing several conversations at once.
 | | [A07] Ask the same question.
 | | [A08] Wait for an answer.
 | | [V] Get the answer.                                        |
+
+| TC ID | W_WB                                                    |
+|-------|---------------------------------------------------------|
+| Purpose                  | Users can access the Çankaya University Chatbot System. |
+| Requirements             | Chatbot system must work on web browser.               |
+| Priority                 | High                                                    |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               |                                                         |
+| Setup                    | Web app must be provided.                               |
+| Procedure                | 
+| [A01] Connect to the web application.                     |
+| Cleanup                  | Close the web application.                              |
+
+| TC ID | W_WD                                                    |
+|-------|---------------------------------------------------------|
+| Purpose                  | Increasing accessibility.                              |
+| Requirements             | The chatbot system must be able to work on a smartphone, a laptop, a computer or a tablet which is connected to the internet using wireless or wired network connection. |
+| Priority                 | High                                                    |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               |                                                         |
+| Setup                    | Web app must be provided.                               |
+| Procedure                | [A01] Connect to the web app.
+| | [A02] Submit question.
+| | [A03] Wait for the answer.
+| | [A04] Get the answer to the question asked.
+| Cleanup                  | Close the web application.                              |
+
+| TC ID | A_AU                                                    |
+|-------|---------------------------------------------------------|
+| Purpose                  | Providing chatbot to all kinds of users.                |
+| Requirements             | Chatbot system shall require no status such as a student or a professor. |
+| Priority                 | Low                                                     |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               |                                                         |
+| Setup                    | Web app must be provided.                               |
+| Procedure                | [A01] Connect to the web app.
+| | [A02] Submit question.
+| | [A03] Wait for the answer.
+| | [A04] Get the answer to the question asked.
+| Cleanup                  | Close the web application.                              |
+
+| TC ID | A_AT                                                    |
+|-------|---------------------------------------------------------|
+| Purpose                  | Providing flexibility on a time basis.                  |
+| Requirements             | Chatbot must be available for 24 hours every day.       |
+| Priority                 | High                                                    |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               |                                                         |
+| Setup                    | Web app must be provided.                               |
+| Procedure                | [A01] Connect to the web app.
+| | [A02] Submit question.
+| | [A03] Wait for the answer.
+| | [A04] Get the answer to the question asked.
+| Cleanup                  | Close the web application.                              |
+
+| TC ID | A_AT                                                    |
+|-------|---------------------------------------------------------|
+| Purpose                  | Providing flexibility on a time basis.                  |
+| Requirements             | Chatbot must be available for 24 hours every day.       |
+| Priority                 | High                                                    |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               |                                                         |
+| Setup                    | Web app must be provided.                               |
+| Procedure                | [A01] Connect to the web app.
+| | [A02] Submit question.
+| | [A03] Wait for the answer.
+| | [A04] Get the answer to the question asked.
+| Cleanup                  | Close the web application.                              |
+
+| TC ID | A_LM                                                    |
+|-------|---------------------------------------------------------|
+| Purpose                  | The chatbot needs to be capable of managing several conversations at once. |
+| Requirements             | The chatbot must be able to handle multiple conversations simultaneously. |
+| Priority                 | High                                                    |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               |                                                         |
+| Setup                    | Web application must be provided.                       |
+| Procedure                | [A01] Start a conversation with chatbot with multiple devices at the same time.
+| | [A02] Submit question.
+| | [A03] Wait for the answer.
+| | [A04] Get the answer to the question asked.
+| Cleanup                  | Close the web application.                              |
+
+
+
+
