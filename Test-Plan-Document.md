@@ -28,47 +28,78 @@
   * [2.6 Availability](#25-availability)
 
 [3. FEATURES NOT TO BE TESTED](#3-features-not-to-be-tested)
+
 [4. ITEM PASS/FAIL CRITERIA](#4-item-pass-fail-criteria)
+
   * [4.1  Exit Criteria](#41-exit-criteria)
+
 [5. REFERENCES](#5-references)
+
 [6. TEST DESIGN SPECIFICATIONS](#6-test-design-specifications)
+
   * [6.1 Understanding Questions](#61-understanding-questions)
+
     > [6.1.1 Subparts of Features to Be Tested](#611-subparts-of-features-to-be-tested)
+
      > [6.1.1.1 Understanding All Questions](#6111-understanding-all-questions)
+
      > [6.1.1.2 Understanding Despite Typos or Expression Disorder](#6112-understanding-despite-typos-or-expression-disorder)
+
     > [6.1.2 Test Cases](#612-test-cases)
 
   * [6.2 Answering to the User](#62-understanding-questions)
+
     > [6.2.1 Subparts of Features to Be Tested](#621-subparts-of-features-to-be-tested)
+
      > [6.2.1.1 Accuracy of Answers](#6211-accuracy-of-answers)
+
      > [6.2.1.2 Answer Changing](#6212-answer-changing)
+
     > [6.2.2 Test Cases](#622-test-cases)
 
   * [6.3 Responding in Time](#63-understanding-questions)
+
     > [6.3.1 Subparts of Features to Be Tested](#631-subparts-of-features-to-be-tested)
+
      > [6.3.1.1 Response Time](#6311-response-time)
+
     > [6.3.2 Test Cases](#632-test-cases)
 
   * [6.4 User Satisfaction](#64-understanding-questions)
+
     > [6.4.1 Subparts of Features to Be Tested](#641-subparts-of-features-to-be-tested)
+
      > [6.4.1.1 Sending Satisfaction Survey to the User](#6411-sending-satisfaction-survey-to-the-user)
+
     > [6.4.2 Test Cases](#642-test-cases)
 
   * [6.5 Working on Different Environments](#65-working-on-different-environments)
+
     > [6.5.1 Subparts of Features to Be Tested](#651-subparts-of-features-to-be-tested)
+
      > [6.5.1.1 Working on Web Browser](#6511-working-on-web-browser)
+
      > [6.5.1.2 Working on Devices](#6511-working-on-devices)
+
     > [6.5.2 Test Cases](#652-test-cases)
 
    * [6.6 Availability](#66-Availability)
+
     > [6.6.1 Subparts of Features to Be Tested](#661-subparts-of-features-to-be-tested)
+
      > [6.6.1.1 Availability to the User](#6611-availability-to-the-user)
+
      > [6.6.1.2 Availability by Time](#6611-availability-by-time)
+
      > [6.6.1.3 Load Managemen](#6611-load-management)
+
     > [6.6.2 Test Cases](#662-test-cases)
 
 [7. DETAIL TEST CASES](#7-detail-test-cases)
+
 [8. TEST RESULTS](#8-test-results)
+
+[9. CONCLUSION](#8-conclusion)
 
 ***
 ***
@@ -425,7 +456,7 @@ The chatbot needs to be capable of managing several conversations at once.
 | | [A04] Get the answer to the question asked.
 | Cleanup                  | Close the web application.                              |
 
-# 7.TEST RESULTS
+# 8.TEST RESULTS
 
 Quality Rating Scale:
 The Quality Rating Scale is a method used to evaluate the quality of the answers provided by the chatbot. This scale allows for a more detailed assessment by considering specific criteria that contribute to the overall quality of the responses. Each criterion can be assigned a rating based on the following scale: 
@@ -456,6 +487,20 @@ The Quality Rating Scale is a method used to evaluate the quality of the answers
 | servis güzergahları nelerdir              | [Link](https://www.cankaya.edu.tr/duyuru/servis.php)               | 10 sec   | Good      |
 | üni eğitim dili ne                        | Eğitim dili ingilizcedir                                           | 10 sec   | Excellent |
 | not ortalamam 2.0 indirim alır mıyım       | öğrencinin                                                        | 10 sec   | Poor      |
+
+# 9. CONCLUSION
+
+Based on the application of the Quality Rating Scale (QRS) to evaluate the answers provided by the chatbot, the overall performance can be summarized as follows: 
+
+Out of the 18 responses evaluated, the chatbot received the rating of "Excellent" in 9 cases. This indicates that the chatbot consistently provided exceptional answers, surpassing expectations and demonstrating a high level of performance. 
+
+Additionally, the chatbot received the rating of "Good" in 4 cases, suggesting that it generally met the expected standards in terms of the evaluated criteria. While there may have been some minor areas for improvement, the chatbot's responses were generally of good quality. 
+
+Furthermore, the chatbot received the rating of "Fair" in 4 cases, indicating that there were noticeable shortcomings in some aspects of the answers. These responses may have exhibited some deficiencies, highlighting the need for further refinement. 
+
+Lastly, the chatbot received the rating of "Poor" in 1 case, signifying a significant deficiency in the quality of the answer. Immediate attention and improvement are required in this area. 
+
+Overall, the chatbot demonstrated a commendable performance, achieving a majority of "Excellent" and "Good" ratings. However, the presence of some "Fair" and "Poor" ratings suggests areas that need further enhancement. By identifying the strengths and weaknesses revealed by the Quality Rating Scale, efforts can be directed towards addressing the shortcomings and improving the chatbot's performance. This will ensure that users receive high-quality responses, enhancing their overall experience with the chatbot.
 
 
 
