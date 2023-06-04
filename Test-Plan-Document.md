@@ -277,5 +277,50 @@ The chatbot needs to be capable of managing several conversations at once.
 | | [V01] Wait for the answer.                                  |
 | Cleanup                  | Close the web application.                              |
 
+| TC ID | AU_AA                                                   |
+|-------|---------------------------------------------------------|
+| Purpose                  | The chatbot should send a link to the user's question. |
+| Requirements             | Chatbot must provide links related to provided answers. |
+| Priority                 | Medium                                                  |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               | UQ_UA, UQ_DT                                            |
+| Setup                    | Web application must be provided.                       |
+| Procedure                | [A01] Connect to the web application.
+| | [A02] Submit question.
+| | [A03] Get the answer to the question asked.                |
+| Cleanup                  | Close the web application.                              |
 
+| TC ID | AU_AC                                                   |
+|-------|---------------------------------------------------------|
+| Purpose                  | The chatbot shall update its answers.                  |
+| Requirements             | Chatbot must change its answers depending on user satisfaction. |
+| Priority                 | Medium                                                  |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               | UQ_UA, UQ_DT                                            |
+| Setup                    | Web application must be provided.                       |
+| Procedure                | [A01] Connect to the web application.
+| | [A02] Submit question.
+| | [A03] Wait for the answer.
+| | [A04] Get the answer to the question asked.
+| | [A05] Answer satisfaction survey.
+| | [A06] Open a new conversation with chatbot.
+| | [A07] Ask the same question.
+| | [A08] Wait for an answer.
+| | [V01] Get the answer.
+| | [V02] Check response.                                     |
+| Cleanup                  | Close the web application.                              |
+
+| TC ID | T_RT                                                    |
+|-------|---------------------------------------------------------|
+| Purpose                  | Answering questions within 7 seconds.                  |
+| Requirements             | Chatbot must answer the asked questions in 7 seconds at most. |
+| Priority                 | Medium                                                  |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               |                                                         |
+| Setup                    | Web application must be provided.                       |
+| Procedure                | [A01] Connect to the web app.
+| | [A02] Submit question.
+| | [A03] Wait for the answer.
+| | [V01] Check response time.                                |
+| Cleanup                  | Close the web application.                              |
 
