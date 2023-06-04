@@ -68,6 +68,7 @@
     > [6.6.2 Test Cases](#662-test-cases)
 
 [7. DETAIL TEST CASES](#7-detail-test-cases)
+[8. TEST RESULTS](#8-test-results)
 
 ***
 ***
@@ -424,6 +425,37 @@ The chatbot needs to be capable of managing several conversations at once.
 | | [A04] Get the answer to the question asked.
 | Cleanup                  | Close the web application.                              |
 
+# 7.TEST RESULTS
+
+Quality Rating Scale:
+The Quality Rating Scale is a method used to evaluate the quality of the answers provided by the chatbot. This scale allows for a more detailed assessment by considering specific criteria that contribute to the overall quality of the responses. Each criterion can be assigned a rating based on the following scale: 
+
+- Poor: The chatbot's answers are significantly deficient in terms of accuracy, relevance, clarity, completeness, or helpfulness.
+- Fair: The chatbot's answers have some shortcomings but also demonstrate certain aspects of accuracy, relevance, clarity, completeness, or helpfulness.
+- Good: The chatbot's answers generally meet the expected standards in terms of accuracy, relevance, clarity, completeness, and helpfulness.
+- Excellent: The chatbot's answers consistently surpass expectations, exhibiting high levels of accuracy, relevance, clarity, completeness, and helpfulness.
+
+| User Question                              | Chatbot Answer (BERT)                                             | Duration | QRS       |
+|-------------------------------------------|-----------------------------------------------------------------|----------|-----------|
+| Staj kaç gün?                             | Staj süreleri ardışık 20 iş günüdür                               | 10 sec   | Excellent |
+| Öğrenci kaydını nasıl sildiririm          | OİM’e başvurarak.                                                 | 10 sec   | Good      |
+| Lisans sertifikamı kim imzalar?           | Rektör ve ilgili dekan/müdür tarafından imzalanır.                 | 10 sec   | Excellent |
+| BB harf notu nedir?                       | 80-84 puana karşılık gelir.                                       | 10 sec   | Excellent |
+| Matematik bölümü var mı?                  | Matematik bölümü %50 burslu kontenjan sayısı 12’dir.               | 10 sec   | Fair      |
+| Hazırlık kaç yıl                          | Hazırlık eğitimi 1 yıldır                                          | 10 sec   | Excellent |
+| Kütüphane hafta içi çalışma saati         | Kütüphane hafta içi çalışma saatleri 09.15-19.00 arasındadır.       | 10 sec   | Excellent |
+| Kütüphane kaça kadar açık?                | Kütüphaneler resmi tatillerde kapalıdır.                           | 10 sec   | Fair      |
+| Kütüphane saatleri nedir                  | Kütüphane hafta sonu çalışma saatleri 10.00-17.00 arasındadır      | 10 sec   | Good      |
+| Yurtta tek kişilik oda fiyatı nedir        | 23 adet tek kişilik oda bulunmaktadır                              | 10 sec   | Fair      |
+| bilgisayar mühendisliği telefon numarası  | ceng.cankaya.edu.tr                                               | 10 sec   | Good      |
+| sınav evrakları kaç yıl saklanır          | beş yıl süreyle                                                   | 10 sec   | Excellent |
+| eğitim ücreti nedir                       | eğitim ücretleri kayıt yaptırmadan önce ödenir                     | 10 sec   | Fair      |
+| eğitim ücreti ne kadardır                 | ders kayıtları için öğrenci öğrenim ücretini ödemelidir            | 10 sec   | Fair      |
+| ücret yıllık kaç tl                       | 55.445 tl’dir                                                     | 10 sec   | Excellent |
+| servisler ücretli mi                      | Çankaya üniversitesi servisleri ücretsizdir                        | 10 sec   | Excellent |
+| servis güzergahları nelerdir              | [Link](https://www.cankaya.edu.tr/duyuru/servis.php)               | 10 sec   | Good      |
+| üni eğitim dili ne                        | Eğitim dili ingilizcedir                                           | 10 sec   | Excellent |
+| not ortalamam 2.0 indirim alır mıyım       | öğrencinin                                                        | 10 sec   | Poor      |
 
 
 
