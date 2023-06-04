@@ -170,6 +170,12 @@ This test case will evaluate whether the chatbot is able to adjust its response 
 
 >### 6.2.2 Test Cases
 
+| TC ID  | Requirements                                                                                                    | Priority | Scenario Description                                            |
+|--------|-----------------------------------------------------------------------------------------------------------------|----------|-----------------------------------------------------------------|
+| AU_AA  | Chatbot must provide links related to provided answers.                                                        | High     | The chatbot must provide correct answers to users.                |
+| AU_AC  | Chatbot must change its answers depending on user satisfaction.                                                | Medium   | The chatbot must adjust answers depending on the inputs given to the system. |
+
+
 * ## 6.3 Responding in Time
 >### 6.3.1 Subparts of Features to Be Tested
 >#### 6.3.1.1 Response Time
@@ -178,6 +184,11 @@ This test case will evaluate the chatbot's response time, which refers to the am
 
 >### 6.3.2 Test Cases
 
+| TC ID  | Requirements                                                                                  | Priority | Scenario Description                                                         |
+|--------|-----------------------------------------------------------------------------------------------|----------|--------------------------------------------------------------------------------|
+| T_RT   | Chatbot must answer the asked questions in 7 seconds at most.                                | Medium   | After a user asks a question, the chatbot shall answer it under 7 seconds.      |
+
+
 * ## 6.4 User Satisfaction
 >### 6.4.1 Subparts of Features to Be Tested
 >#### 6.4.1.1 Sending Satisfaction Survey to the User
@@ -185,6 +196,11 @@ This test case will evaluate the chatbot's response time, which refers to the am
 The chatbot system will send a survey at the end of every conversation. To check if the chatbot system sends a survey, multiple conversations will be examined.
 
 >### 6.4.2 Test Cases
+
+| TC ID  | Requirements                                                                                                      | Priority | Scenario Description                                                         |
+|--------|-------------------------------------------------------------------------------------------------------------------|----------|--------------------------------------------------------------------------------|
+| US_SS  | After every conversation chatbot shall send a satisfaction survey to the user.                                  | High     | Chatbot must arrange its answer if the user specified s/he is not happy with responses. |
+
 
 * ## 6.5 Working on Different Environments
 >### 6.5.1 Subparts of Features to Be Tested
