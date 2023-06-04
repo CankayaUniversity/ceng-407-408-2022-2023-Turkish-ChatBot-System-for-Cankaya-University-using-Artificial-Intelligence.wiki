@@ -60,6 +60,13 @@
      > [6.5.1.2 Working on Devices](#6511-working-on-devices)
     > [6.5.2 Test Cases](#652-test-cases)
 
+   * [6.6 Availability](#66-Availability)
+    > [6.6.1 Subparts of Features to Be Tested](#661-subparts-of-features-to-be-tested)
+     > [6.6.1.1 Availability to the User](#6611-availability-to-the-user)
+     > [6.6.1.2 Availability by Time](#6611-availability-by-time)
+     > [6.6.1.3 Load Managemen](#6611-load-management)
+    > [6.6.2 Test Cases](#662-test-cases)
+
 [7. DETAIL TEST CASES](#7-detail-test-cases)
 
 ***
