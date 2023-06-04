@@ -214,5 +214,32 @@ The chatbot system shall work on different kinds of devices such as smartphones,
 
 >### 6.5.2 Test Cases
 
+| TC ID  | Requirements                                                                                                             | Priority | Scenario Description                                                                   |
+|--------|--------------------------------------------------------------------------------------------------------------------------|----------|----------------------------------------------------------------------------------------|
+| W_WB   | The chatbot system must work on a web browser.                                                                           | High     | The chatbot system will be worked on different web browsers.                            |
+| W_WD   | The chatbot system must be able to work on a smartphone, a laptop, a computer or a tablet which is connected to the internet using wireless or wired network connection. | High     | The chatbot system will be worked on different devices.                                 |
+
+* ## 6.6 Availability
+>### 6.6.1 Subparts of Features to Be Tested
+>#### 6.6.1.1 Availability to the User
+
+The chatbot system should be accessible to all users who wonder about Çankaya University.
+
+>#### 6.6.1.2 Availability by Time
+
+The chatbot system should be accessible 24 hours a day.
+
+>#### 6.6.1.3 Load Management
+
+The chatbot needs to be capable of managing several conversations at once.
+
+>### 6.6.2 Test Cases
+
+| TC ID  | Requirements                                                                                         | Priority | Scenario Description                                                         |
+|--------|------------------------------------------------------------------------------------------------------|----------|------------------------------------------------------------------------------|
+| A_AU   | Chatbot system shall require no status such as a student or a professor.                           | Low      | Chatbot system can be used by all types of users.                             |
+| A_AT   | Chatbot must be available for 24 hours every day.                                                  | High     | Chatbot shall be tested during the day.                                       |
+| A_LM   | The chatbot must be able to handle multiple conversations simultaneously.                           | High     | The system shall manage conversations with more than one user at the same time. |
+
 
 # 7.DETAIL TEST CASES
