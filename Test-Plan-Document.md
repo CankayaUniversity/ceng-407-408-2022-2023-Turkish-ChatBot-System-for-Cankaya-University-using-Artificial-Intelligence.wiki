@@ -37,7 +37,7 @@
 
 [6. TEST DESIGN SPECIFICATIONS](#6-test-design-specifications)
 
-  > [6.1 Understanding Questions](#61-understanding-questions)
+  * [6.1 Understanding Questions](#61-understanding-questions)
 
     > [6.1.1 Subparts of Features to Be Tested](#611-subparts-of-features-to-be-tested)
 
@@ -85,7 +85,7 @@
 
    * [6.6 Availability](#66-Availability)
 
-    > [6.6.1 Subparts of Features to Be Tested](#661-subparts-of-features-to-be-tested)
+     > [6.6.1 Subparts of Features to Be Tested](#661-subparts-of-features-to-be-tested)
 
      > [6.6.1.1 Availability to the User](#6611-availability-to-the-user)
 
@@ -93,7 +93,7 @@
 
      > [6.6.1.3 Load Managemen](#6611-load-management)
 
-    > [6.6.2 Test Cases](#662-test-cases)
+     > [6.6.2 Test Cases](#662-test-cases)
 
 [7. DETAIL TEST CASES](#7-detail-test-cases)
 
