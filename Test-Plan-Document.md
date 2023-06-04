@@ -91,7 +91,7 @@
 
      > [6.6.1.2 Availability by Time](#6611-availability-by-time)
 
-     > [6.6.1.3 Load Managemen](#6611-load-management)
+     > [6.6.1.3 Load Management](#6611-load-management)
 
      > [6.6.2 Test Cases](#662-test-cases)
 
