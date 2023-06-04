@@ -264,5 +264,18 @@ The chatbot needs to be capable of managing several conversations at once.
  || - [V01] Wait for the answer.                               |
 | Cleanup                  | Close the web application.                              |
 
+| TC ID | UQ_DT                                                    |
+|-------|---------------------------------------------------------|
+| Purpose                  | Understanding questions with typo or expression mistake. |
+| Requirements             | The chatbot should be able to correctly interpret the sentence written by the user, even if there is a typo or expression disorder in the sentence. |
+| Priority                 | High                                                    |
+| Estimated Time Needed    | Under 10 seconds                                       |
+| Dependency               |                                                         |
+| Setup                    | Web app must be provided.                               |
+| Procedure                | [A01] Connect to the web app.
+| | [A02] Submit question.
+| | [V01] Wait for the answer.                                  |
+| Cleanup                  | Close the web application.                              |
+
 
 
