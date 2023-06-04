@@ -41,9 +41,9 @@
 
     > [6.1.1 Subparts of Features to Be Tested](#611-subparts-of-features-to-be-tested)
 
-        > [6.1.1.1 Understanding All Questions](#6111-understanding-all-questions)
+      > [6.1.1.1 Understanding All Questions](#6111-understanding-all-questions)
 
-        > [6.1.1.2 Understanding Despite Typos or Expression Disorder](#6112-understanding-despite-typos-or-expression-disorder)
+      > [6.1.1.2 Understanding Despite Typos or Expression Disorder](#6112-understanding-despite-typos-or-expression-disorder)
 
     > [6.1.2 Test Cases](#612-test-cases)
 
