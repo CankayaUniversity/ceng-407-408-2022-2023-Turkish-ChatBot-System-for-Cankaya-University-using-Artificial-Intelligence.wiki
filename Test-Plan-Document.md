@@ -152,6 +152,12 @@ Whether the chatbot is able to understand user questions despite typos or expres
 
 In this section, Understanding Questions feature related test cases are listed.
 
+| TC ID  | Requirements                                                                                         | Priority | Scenario Description                                     |
+|--------|------------------------------------------------------------------------------------------------------|----------|----------------------------------------------------------|
+| UQ_AQ  | The chatbot must be able to correctly understand the question its user is asking.                 | High     | The chatbot can understand all questions from different domains. |
+| UQ_DT  | The chatbot should be able to correctly interpret the sentence written by the user, even if there is a typo or expression disorder in the sentence. | High     | The chatbot understands questions with typos.                   |
+
+
 * ## 6.2 Answering to the User
 >### 6.2.1 Subparts of Features to Be Tested
 >#### 6.2.1.1 Accuracy of Answers
