@@ -24,6 +24,9 @@ Contents:
 * [Project Presentation 407]
 * [Project Work Plan 408]
 * [Test Plan Document]
+* [Project Poster]
+* [Project Report 408]
+* [Project Presentation 408]
 
 
 [@aydandemirbuken]: <https://github.com/aydandemirbuken>
@@ -42,3 +45,6 @@ Contents:
 [Project Presentation 407]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Presentation-407>
 [Project Work Plan 408]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Work-Plan-408>
 [Test Plan Document]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Test-Plan-Document>
+[Project Poster]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Poster>
+[Project Report 408]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Report-408>
+[Project Presentation 408]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Presentation-408>
