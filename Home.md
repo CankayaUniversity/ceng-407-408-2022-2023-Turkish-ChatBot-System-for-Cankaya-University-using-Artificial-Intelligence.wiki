@@ -27,6 +27,7 @@ Contents:
 * [Project Poster]
 * [Project Report 408]
 * [Project Presentation 408]
+* [Project Demo Video]
 
 
 [@aydandemirbuken]: <https://github.com/aydandemirbuken>
@@ -48,3 +49,4 @@ Contents:
 [Project Poster]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Poster>
 [Project Report 408]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Report-408>
 [Project Presentation 408]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Presentation-408>
+[Project Demo Video]:<https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Turkish-ChatBot-System-for-Cankaya-University-using-Artificial-Intelligence/wiki/Project-Demo-Video>
